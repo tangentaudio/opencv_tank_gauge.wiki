@@ -1,11 +1,19 @@
 ## Bill of Materials
 
-* [12mm x 2mm rare earth magnets](https://www.amazon.com/gp/product/B07BK7SZD3/)
+* (Qty 6) [12mm x 2mm rare earth magnets](https://www.amazon.com/gp/product/B07BK7SZD3/)
 * [Matte White PLA filament](https://www.amazon.com/dp/B09G8HDL1Q)
 * PETG filament (any color)
-* Cyanoacrylate adhesive (Super Glue)
-* M2.5 hardware (TBD)
+* M2.5 screws (TBD)
+* M2.5 brass insert nuts (TBD)
 * Thin EVA foam or similar
+* Cyanoacrylate adhesive (aka super glue)
+
+## Tools
+
+* 3D Printer
+* X-Acto style knife for cutting foam and parts cleanup
+* Sandpaper or emery board for parts fitting and cleanup 
+* Screwdrivers and hex drivers for hardware
 
 ## 3D Printed Parts
 
