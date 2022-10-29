@@ -134,6 +134,10 @@ Collect all of the required parts for the camera assembly.  You should have:
 * (Qty 2) M2.5 washers
 * (Qty 2) M2 x 8mm L socket head cap screws
 * (Qty 2) M2 nuts
-* 
+* Long M2.5 screw for heating inserts
+
 ![image](https://user-images.githubusercontent.com/3910098/198855762-9672e960-ceb5-4430-b231-4b3bb7374941.png)
+
+Thread an insert onto the long M2.5 screw and heat it with a heat gun.
+
 
