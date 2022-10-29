@@ -5,6 +5,7 @@
 * PETG filament (any color)
 * M2.5 screws (TBD)
 * M2.5 brass insert nuts (TBD)
+* (Qty 3) 10-24 x 1/2" socket head cap screws
 * Thin EVA foam or similar
 * Cyanoacrylate adhesive (aka super glue)
 
@@ -13,7 +14,7 @@
 * 3D Printer
 * X-Acto style knife for cutting foam and parts cleanup
 * Sandpaper or emery board for parts fitting and cleanup 
-* Screwdrivers and hex drivers for hardware
+* Screwdrivers and hex drivers
 * Needle nose pliers
 * Heat gun (for hot-insert brass nuts)
 
