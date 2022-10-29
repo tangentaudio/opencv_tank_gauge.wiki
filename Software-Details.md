@@ -6,3 +6,10 @@ The software is primarily written in Python, and is split into distinct processe
 * Display module (`display.py`) - Responsible for driving NeoPixel RGB LEDs to show status and tank level.
 * Home Assistant module (`hass.py`) - Responsible for updating Home Assistant with tank level readings.
 * Web app (`webapp/`) - A very basic Flask/HTML5/Javascript web front end that allows real-time tuning of CV parameters, showing a live camera image, and providing a basic REST API.
+
+
+## Web Interface
+
+### Real-Time Tuner
+
+![Tuner Web Page](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/doc/tuner.png)
