@@ -1,18 +1,22 @@
 ## Requirements
 
-The mechanical design for this project is only suitable as-is for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.
+The mechanical design of this project is only suitable (without modification) for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849236-c68ebfc0-9dc6-403d-8e05-75f4fb2397c8.png)
 
-There are many types of gauges and vials in the wild.  The concepts and software of this project could easily be applied to other models, but it's beyond the scope of this project at this time to support every type.
+There are many types of gauges and vials in the wild.  The concepts and software of this project could easily be applied to other models, but it's beyond the scope of this project to support every type.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849002-b13c4828-b9b0-420b-87ae-323062d04406.png)
 
-Start by inspecting your gauge vial.  If it's short and stubby like the middle image, this project definitely won't work without major changes.  It's designed to work with the style on the left, and it _may_ work with the style on the right, but might require a modified base plate design.  If in doubt, 3D print the [Base Mount](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#base-mount-basemountstl) part first - a quick and easy print.  Test this for fitment before proceeding.
+Start by inspecting your gauge vial.  If it's short and stubby like the middle image, this design definitely won't work without major changes.  It's designed to work with the style on the left, and it _may_ work with the style on the right, but might require a modified base plate design.  If in doubt, 3D print the [Base Mount](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#base-mount-basemountstl) part first - a quick and easy print.  Test this for fitment before proceeding.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849143-405a357d-3fa3-4b7f-83a0-dd3badf77235.png)
 
-Slight modification of the clear plastic vial cover by removing half of the painted markings with isopropyl alcohol helps improve reading accuracy dramatically.  If you're uncomfortable modifying your current vial, you can get a [replacement gauge vial](https://www.amazon.com/Equipment-6495-Tank-Gauge-Vial/dp/B0057HNH1U) online or from your oil supplier.
+## Vial Modification
+
+Slight modification of the clear plastic vial helps improve the computer vision process dramatically. By removing half of the painted markings with isopropyl alcohol and a rag, it removes markings that might "confuse" the computer vision algorithm.  If you're uncomfortable modifying your current vial, you can get a [replacement gauge vial](https://www.amazon.com/Equipment-6495-Tank-Gauge-Vial/dp/B0057HNH1U) online or from your oil supplier.  My old vial was cracked from prior over-tightening, so it was worth replacing as part of this project.
+
+It's best to fully assemble the project before you modify your vial, as the exact positioning of the vial and 3D printed parts will vary from installation to installation.  By assembling everything first, you can easily tape off the side of the vial that faces the camera, and remove the markings on the opposite side.  I removed markings on two vials fairly easily with some 90% isopropyl, a paper towel, and a little bit of patience.  The black paint used is not very tenacious and came off easily, especially on the newer replacement vial I bought online.
 
 ## Bill of Materials
 
