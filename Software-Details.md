@@ -16,6 +16,13 @@ This module runs in a continuous loop:
 * Injects a JPEG-encoded tuning preview image into Redis every frame showing detected regions and other helpful data
 * Publishes messages on Redis using the pub-sub mechanism to alert other modules that a new preview frame and/or level data are available
 
+### Web App - [`webapp/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/webapp)
+
+The web app is built around a Flask back-end and HTML5/JS front-end.  The primary function is to provide a tuning interface, which shows a real-time preview of the camera image and provides various controls to adjust CV processing parameters.  Additionally, a basic REST API is provided to allow query of current gauge level.
+
+The web back-end connects with the SQLite3 database to retrieve and store configuration values.  It also connects with Redis to inject config values, as well as query the current frame and level data.  The back-end provides a basic image streaming endpoint that supplies JPEG-encoded frames to a client on a continuous basis, as they are produced.  An endpoint is also provided which allows the front-end controls to modify configuration parameters, resulting in storage in the SQLite3 database as well as being injected into Redis.
+
+Because the CV module continuously refreshes configuration values from Redis, the end result is that changes made on the tuning page are reflected in short order, and updated results can be seen on the preview image within a frame or two of making a change.  This makes it a relatively intuitive process to tune the computer vision parameters.
 
 ### Display module - [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/display.py)
 
@@ -30,7 +37,6 @@ This module runs in a continuous loop:
 
 
 * Home Assistant module (`hass.py`) - Responsible for updating Home Assistant with tank level readings.
-* Web app (`webapp/`) - A very basic Flask/HTML5/Javascript web front end that allows real-time tuning of CV parameters, showing a live camera image, and providing a basic REST API.
 
 
 ## Web Interface
