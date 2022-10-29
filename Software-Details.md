@@ -28,6 +28,8 @@ Because the CV module continuously refreshes configuration values from Redis, th
 
 ### Display module - [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/display.py)
 
+![image](https://user-images.githubusercontent.com/3910098/198847533-4a220e9f-59e9-44fc-b9a3-c617c91fe058.png)
+
 This simple module is responsible for driving NeoPixel-style WS2812 RGB LEDs to show simple animated LED patterns indicating status and tank level.  The WS2812 LEDs are driven directly from a GPIO pin on the Pi, which is made possible by the [Adafruit NeoPixel Pi Library](https://learn.adafruit.com/neopixels-on-raspberry-pi).  This library does some clever tricks to use hardware on the processor to produce stable timing output for the NeoPixel LEDs.  In order to access the low-level hardware to accomplish this, this process must run as root - one of the main reasons it's split out from other components in this system.
 
 This module runs in a continuous loop:
