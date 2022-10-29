@@ -1,6 +1,10 @@
 ## Requirements
 
-The mechanical design for this project is only suitable as-is for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.  The concepts and software could easily be applied to other models, but it's beyond the scope of this project to work with every type of gauge available.
+The mechanical design for this project is only suitable as-is for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.  .
+
+![image](https://user-images.githubusercontent.com/3910098/198849236-c68ebfc0-9dc6-403d-8e05-75f4fb2397c8.png)
+
+There are many types of gauges and vials in the wild.  The concepts and software of this project could easily be applied to other models, but it's beyond the scope of this project at this time to support every type.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849002-b13c4828-b9b0-420b-87ae-323062d04406.png)
 
