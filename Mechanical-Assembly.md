@@ -108,10 +108,15 @@ The Scully gauge body is a metal casting that has some raised lettering, and a s
 
 You likely have some existing packaging material around your house/lab that would work well for this purpose.  Even a piece of cardboard would work reasonably well.  Using an X-Acto knife and the base mount as a template, cut the foam material to the same footprint as the base mount.
 
-### Install Base Plate
+### Install Base Plate and Base Cover
 
 Remove the three screws from the Scully gauge, and slide the gasket and base mount over the top of the gauge.  Replace the screws with three #10-24 1/2" SHCS.  Don't over-torque these so much that you deform the base mount.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849143-405a357d-3fa3-4b7f-83a0-dd3badf77235.png)
+
+Once the Base Mount is installed, slide the Base Cover over the gauge vial.  The ridges should point down.  You can then test-fit the magnet mounting of the Wall Structure, and choose your preferred orientation.  Choose a direction that keeps the curved wall pointed away from where you wish to view the LED level indicator.
+
+![image](https://user-images.githubusercontent.com/3910098/198850945-25c706d3-a92d-40cd-a04a-7f2a66c785e0.png)
+
 
 
