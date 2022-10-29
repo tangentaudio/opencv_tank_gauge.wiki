@@ -138,6 +138,13 @@ Collect all of the required parts for the camera assembly.  You should have:
 
 ![image](https://user-images.githubusercontent.com/3910098/198855762-9672e960-ceb5-4430-b231-4b3bb7374941.png)
 
-Thread an insert onto the long M2.5 screw and heat it with a heat gun.
+Thread an insert onto the long M2.5 screw, hold it with needle nose pliers, and heat it with a heat gun.
 
+![image](https://user-images.githubusercontent.com/3910098/198855890-1da58766-6079-4848-9391-ad111306b768.png)
+
+When hot, gently insert it into the holes on the camera mount print.
+
+![image](https://user-images.githubusercontent.com/3910098/198855913-0875b5b0-8ae3-4d19-83d5-d4cff1a1734f.png)
+
+Repeat this for the other insert.
 
