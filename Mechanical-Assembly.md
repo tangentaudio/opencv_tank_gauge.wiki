@@ -1,6 +1,6 @@
 ## Requirements
 
-The mechanical design for this project is only suitable as-is for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.  .
+The mechanical design for this project is only suitable as-is for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.
 
 ![image](https://user-images.githubusercontent.com/3910098/198849236-c68ebfc0-9dc6-403d-8e05-75f4fb2397c8.png)
 
