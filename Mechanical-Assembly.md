@@ -142,9 +142,26 @@ Thread an insert onto the long M2.5 screw, hold it with needle nose pliers, and 
 
 ![image](https://user-images.githubusercontent.com/3910098/198855890-1da58766-6079-4848-9391-ad111306b768.png)
 
-When hot, gently insert it into the holes on the camera mount print.
+When hot, gently insert it into the appropriate hole on the camera mount print.
 
 ![image](https://user-images.githubusercontent.com/3910098/198855913-0875b5b0-8ae3-4d19-83d5-d4cff1a1734f.png)
 
 Repeat this for the other insert.
+
+Next, insert the flat flex camera cable into the camera and close the locks.  If you're uncomfortable with the technique, some Googling should help you out.
+
+![image](https://user-images.githubusercontent.com/3910098/198855978-9f63bc61-e940-4772-92fb-34e8975590e4.png)
+
+Mount the camera module to the mount using the two M2 screws and nuts.  You can pick any two opposite corners for the screws.
+
+![image](https://user-images.githubusercontent.com/3910098/198856013-ef4f6e5d-4a8c-4235-9813-f7547bc23962.png)
+![image](https://user-images.githubusercontent.com/3910098/198856017-26549638-e2e6-4cd0-8465-902f189d11dd.png)
+
+Lastly, mount the camera assembly in the slot on the rear of the main enclosure body.  The boss on the rear of the camera assembly should fit cleanly in the slot on the enclosure body and slide up and down with minimal resistance.  If there is resistance, you might want to do some light sanding inside of the slot.
+
+![image](https://user-images.githubusercontent.com/3910098/198856052-b7a749ae-72c9-44eb-9540-3e173e53cab8.png)
+
+Using the two M2.5 screws and washers, secure the camera assembly to the enclosure body.  Keep the camera near the top for now, and don't tighten the screws too strongly.  This will give you access to the lens to adjust the focus so it can clearly "see" the tank gauge.  The final position is much lower in the enclosure, and will also be set in a later step.
+
+![image](https://user-images.githubusercontent.com/3910098/198856066-34908a51-3a5e-4d54-843d-174e04019d64.png)
 
