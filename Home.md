@@ -24,7 +24,7 @@ However, this project _is_ a good way to have some fun, build something cool, an
 
 ## Requirements
 
-Firstly, this project has been designed with indoor (basement) oil tanks in mind.  The 3D-printed enclosure is not weather-tight, and is designed around materials (PLA, particularly) that are not great when exposed to the elements.  Also, it's powered by an AC wall adapter, which would generally be unsafe to use outdoors.  If your tank is outdoors, or even in a crawlspace area, you should consider a different solution.
+Firstly, this project has been designed with indoor (basement) oil tanks in mind.  The 3D-printed enclosure is not weather-tight, and is designed around materials (PLA, particularly) that quickly degrade when exposed to the elements.  Also, it's powered by an AC wall adapter, which would generally be unsafe to use outdoors.  If your tank is outdoors, or even in a crawlspace area, you should consider a different solution.
 
 Secondly, the mechanical design is only suitable for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.  The concepts and software could easily be applied to other models, but you'll be on your own.  Read more in the [Gauge Requirements](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#requirements) section to make sure you have a compatible gauge before proceeding.
 
@@ -40,6 +40,8 @@ You will need access to a 3D printer and specific filament to build this project
 Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
 
 ## Software 
+
+![image](https://user-images.githubusercontent.com/3910098/198852331-1a2fca58-f6d0-4a33-a3ff-259271601a17.png)
 
 Software is primarily written in Python, and is intended to run on Raspberry Pi OS on a standard Raspberry Pi Zero W.
 
