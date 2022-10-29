@@ -19,9 +19,9 @@ Software is primarily written in Python, and is intended to run on Raspberry Pi 
 
 ### Details
 
-Jump to the [software details page](Software-Details) to read about how the software is structured.
+Jump to the [Software Details](Software-Details) page to read about how the software is structured.
 
 ### Installation
 
-Jump to the [software installation page](Software-Installation) to read about how to set up the software on your Pi.
+Jump to the [Software Installation](Software-Installation) page to read about how to set up the software on your Pi.
 
