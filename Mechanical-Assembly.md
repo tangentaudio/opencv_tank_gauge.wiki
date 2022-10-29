@@ -15,7 +15,17 @@ This is a part I chose to print in PETG for flexibility and durability, since it
 
 ![image](https://user-images.githubusercontent.com/3910098/198836519-022221b6-465b-4824-8c5c-2dc80499b9f1.png)
 
+### Base Cover
 
+This is a simple part printed in matte white PLA, which slides over the gauge to cover up the base once the base mount has been installed.
+
+![image](https://user-images.githubusercontent.com/3910098/198836673-9945797e-4772-48f6-bc94-7fa73585e299.png)
+
+### Wall Structure
+
+This is the largest print for the project, but it's a fairly easy one.  This part must be printed in white filament, or you must paint the inside of it white if you use another color.  The interior color is critical because it's a factor for the computer vision and lighting.
+
+![image](https://user-images.githubusercontent.com/3910098/198836746-4bf2faaa-f678-4835-8078-a88649a71311.png)
 
 
 ### Enclosure Rendering
