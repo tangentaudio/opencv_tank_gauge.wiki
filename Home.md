@@ -16,11 +16,11 @@ Oil is typically delivered to the end user either by customer request, or on a s
 
 Some oil companies have hopped on the bandwagon of electronic sensing and remote reporting of tank levels to improve this situation, but it seems to be the exception rather than the rule.  Oil companies tend to be low-tech in nature, and troubleshooting electronic devices and IT issues is not their forte.
 
-This DIY project uses a Raspberry Pi and a tiny video camera to "read" the oil tank gauge level, using basic computer vision techniques.  It provides the level reading to Home Assistant, where the Home Assistant app can show the oil level on screen at a glance, from anywhere.  Home Assistant can also be configured to generate push notifications or make voice assistant (e.g. Alexa, Google Home) announcements if the oil level has fallen to a low level.
+This DIY project uses a $5 Raspberry Pi with WiFi and a tiny video camera to "read" the oil tank gauge level, using basic computer vision techniques.  It provides the level reading to Home Assistant, where the Home Assistant app can show the oil level on screen at a glance, from anywhere.  Home Assistant can also be configured to generate push notifications or make voice assistant (e.g. Alexa, Google Home) announcements if the oil level has fallen to a low level.
 
 Is this technically the _best_ or even a _sensible_ way to read the level of your oil tank?  _Most assuredly, no._  There are a variety of commercial electronic gauges on the market which replace a classic float gauge.  Generally these use some form of distance sensor (e.g. TOF) to measure the distance from the top of the tank down to the oil, and use some math to account for the rounded shape of most tanks and produce a readout.  The downside to these gauges are usually high price, and that they involve an invasive change to your fuel oil tank, which may be in a gray area in terms of local safety regulations and future insurance claims.  Most also lose the basic "at-a-glance" functionality that a classic float gauge provides, and only provide an electronic reading.  Many are also cloud-based solutions, and of unknown reliability or quality.
 
-However, this project _is_ a good way to have some fun, build something cool, and maybe learn a little about basic computer vision algorithms.  If this appeals to you, then maybe this is a project for you.  It also has some real upsides, such as being non-invasive and removable from the tank in moments, restoring the original gauge function.
+However, this project _is_ a good way to have some fun, build something cool, and maybe learn a little about basic computer vision algorithms.  Many makers and hobbyists already have 3D printers and Raspberry Pi boards lying around, so costs may also be quite low.  If this appeals to you, then maybe this is a project for you.  It also has some real upsides, such as being non-invasive and removable from the tank in moments, restoring the original gauge function.  Also, it does not use any mystery cloud services, and all data will remain on your home network.
 
 ## Requirements
 
@@ -31,21 +31,27 @@ Secondly, the mechanical design is only suitable for a [Scully Twis-Lok](https:/
 
 ## Electronics
 
+You will need to do some very basic soldering and wiring for this project.  It's simple enough that a custom circuit board is not needed, but there are a handful of connections that must be made.
+
 Jump to the [Electronics Assembly](Electronics-Assembly) page for more details.
 
 ## Mechanical
 
-You will need access to a 3D printer and specific filament to build this project.  I used a Prusa Mk3 for the prototypes with great success.
+You will need access to a 3D printer and some basic mechanical skills to build this project.
 
 Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
 
 ## Software 
 
+Software is primarily written in Python, and is intended to run on Raspberry Pi OS.  You won't need to know how to program in Python to use this project, but it won't hurt to have some basic Linux familiarity to get the Pi configured and the software installed.
+
+### Web Interface
+
+Once installed, the software provides a web browser interface to tune/adjust the image processing algorithm.
+
 ![image](https://user-images.githubusercontent.com/3910098/198852331-1a2fca58-f6d0-4a33-a3ff-259271601a17.png)
 
-Software is primarily written in Python, and is intended to run on Raspberry Pi OS on a standard Raspberry Pi Zero W.
-
-### Details
+### More Details
 
 Jump to the [Software Details](Software-Details) page to read about how the software is structured.
 
