@@ -34,7 +34,7 @@ Matte filament or paint is best to reduce reflections to attain even lighting.
 
 ### Lower Lid and Mid Lid
 
-These parts should be printed in the same white PLA as the wall structure above.  The inside of the lower lid should be painted white if you use a different color.  These two parts get glued together with cyanoacrylate adhesive once printed, the flat sides 
+These parts should be printed in the same white PLA as the wall structure above.  The inside of the lower lid should be painted white if you use a different color.  These two parts get glued together with cyanoacrylate adhesive once printed, with the two flat sides shown against the build plate mating together.
 
 ![image](https://user-images.githubusercontent.com/3910098/198836969-7d8e00b4-6805-4029-91a9-0261766704a2.png)
 
