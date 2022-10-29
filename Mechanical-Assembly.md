@@ -14,6 +14,8 @@
 * X-Acto style knife for cutting foam and parts cleanup
 * Sandpaper or emery board for parts fitting and cleanup 
 * Screwdrivers and hex drivers for hardware
+* Needle nose pliers
+* Heat gun (for hot-insert brass nuts)
 
 ## 3D Printed Parts
 
