@@ -38,13 +38,12 @@ This module runs in a continuous loop:
 * Main task listens on Redis for published messages that indicate new level data available
 * When new data is available, update the LED thread with the new state and level information
 
+### Home Assistant module - [`hass.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/hass.py)
+
+![image](https://user-images.githubusercontent.com/3910098/198847729-22bd4cd3-d409-4710-8d62-215b0b661022.png)
+
+This module is responsible for updating Home Assistant with new tank level readings when they are published.  It simply subscribes to the appropriate channel via Redis and waits for update messages.  Whenever a new value is available, it uses the Home Assistant API to update a tank level sensor entity within Home Assistant.
+
+This module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  At the moment, it is stored in a file, `clients/token.hass`.
 
 
-* Home Assistant module (`hass.py`) - Responsible for updating Home Assistant with tank level readings.
-
-
-## Web Interface
-
-### Real-Time Tuner
-
-![Tuner Web Page](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/doc/tuner.png)
