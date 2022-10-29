@@ -27,18 +27,17 @@ Firstly, this project has been designed with indoor (basement) oil tanks in mind
 
 Secondly, the mechanical design is only suitable for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.  The concepts and software could easily be applied to other models, but you'll be on your own.  Read more in the [Gauge Requirements](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#requirements) section to make sure you have a compatible gauge before proceeding.
 
+## Mechanical
+
+You will need access to a 3D printer and some basic mechanical skills to build this project.
+
+Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
 
 ## Electronics
 
 You will need to do some very basic soldering and wiring for this project.  It's simple enough that a custom circuit board is not needed, but there are a handful of connections that must be made.
 
 Jump to the [Electronics Assembly](Electronics-Assembly) page for more details.
-
-## Mechanical
-
-You will need access to a 3D printer and some basic mechanical skills to build this project.
-
-Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
 
 ## Software 
 
