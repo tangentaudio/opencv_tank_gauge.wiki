@@ -3,9 +3,13 @@
 ## Introduction
 Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists with experience in 3D printing, electronics, and Linux/Pi should be fine.
 
+## Background
+
 First, why would you want or need to read the level of your oil tank? You may also be wondering why anyone would even _have_ an oil tank in their home to begin with?  Home heating oil/fuel oil is an archaic, but popular means of heating homes and making hot water in certain parts of the USA and some other parts of the world.  Yet, it's nearly unheard of in other parts of the country and/or world.  So, where natural gas might be commonly used to produce heat and hot water, many people (particularly in the Northeastern part of the US) use a close cousin to diesel fuel for this purpose.
 
 Oil is typically delivered to the end user either by customer request, or on a seemingly haphazard "automatic" basis when under contract with an oil company.  This automatic method is based on their own algorithms that attempt to determine usage based on past usage and recent local weather.  These algorithms are not perfect, and sometimes homes run out of oil.  Furthermore, oil tanks are typically located in basements, in crawl spaces, or outdoors, and not in places where it's easy or convenient to regularly check the visual gauge.  So if the oil contract is by request, it's important to remember to check the tank level frequently and call in an order promptly when it's low.  And even if it's an automatic fill contract, it's a good idea to check it often, because sometimes usage exceeds predicted amounts, and running out is not fun in the middle of the winter.  Running out of oil involves an emergency delivery from the company (sometimes at a premium price), and a fussy re-priming of the oil burner.  It can also result in costly frozen pipes and other home damage in extreme cases if a home is unattended for a period of time.
+
+## Justification
 
 This project uses a Raspberry Pi and a small video camera to "read" the oil tank gauge level, using basic computer vision techniques.  It provides the level reading to Home Assistant, where the Home Assistant smart phone app can show the oil level on screen at a glance, from anywhere.  Home Assistant can also be configured to generate push notifications or make voice assistant (e.g. Alexa, Google Home) announcements if the oil level has fallen to a low level.
 
