@@ -47,7 +47,7 @@ Detail is not particularly critical for any of these parts, so I chose to print 
 
 The STL files are located in the Git repository under the [`mechanical/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/mechanical) directory.
 
-### Base Mount [`BaseMount.stl`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/mechanical/BaseMount.stl)
+### Base Mount - [`BaseMount.stl`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/mechanical/BaseMount.stl)
 
 This part is printed in PETG for flexibility, since it is bolted to the oil tank gauge and may see some minor flexing.  You can probably get away with printing it in PLA if you're careful when you attach it to the tank gauge.
 
