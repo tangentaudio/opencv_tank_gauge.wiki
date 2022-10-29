@@ -10,8 +10,6 @@ There are many types of gauges and vials in the wild.  The concepts and software
 
 Start by inspecting your gauge vial.  If it's short and stubby like the middle image, this design definitely won't work without major changes.  It's designed to work with the style on the left, and it _may_ work with the style on the right, but might require a modified base plate design.  If in doubt, 3D print the [Base Mount](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#base-mount-basemountstl) part first - a quick and easy print.  Test this for fitment before proceeding.
 
-![image](https://user-images.githubusercontent.com/3910098/198849143-405a357d-3fa3-4b7f-83a0-dd3badf77235.png)
-
 ## Vial Modification
 
 Slight modification of the clear plastic vial helps improve the computer vision process dramatically. By removing half of the painted markings with isopropyl alcohol and a rag, it removes markings that might "confuse" the computer vision algorithm.  If you're uncomfortable modifying your current vial, you can get a [replacement gauge vial](https://www.amazon.com/Equipment-6495-Tank-Gauge-Vial/dp/B0057HNH1U) online or from your oil supplier.  My old vial was cracked from prior over-tightening, so it was worth replacing as part of this project.
@@ -101,5 +99,17 @@ Both the Base Mount and the Wall Structure are designed to accept magnets.  The 
 Depending on the accuracy of your 3D printer, you may find the magnets press fit and stay put, or you may find that you need to glue them.  You may also find that you need to carefully enlarge the holes slightly so the magnets fit.
 
 You can use cyanoacrylate glue to secure the magnets to PLA.  A small dab of hot glue is likely a better choice for PETG.  It's critical for the magnets to sit flat in the holes, so take your time with this.
+
+### Cut Gasket
+
+The Scully gauge body is a metal casting that has some raised lettering, and a slight angle to it.  To help account for the variability in this surface, I used a thin piece of EVA foam sandwiched in between the base mount and the top of the gauge body. 
+
+You likely have some existing packaging material around your house/lab that would work well for this purpose.  Even a piece of cardboard would work reasonably well.  Using an X-Acto knife and the base mount as a template, cut the foam material to the same footprint as the base mount.
+
+### Install Base Plate
+
+Remove the three screws from the Scully gauge, and slide the gasket and base mount over the top of the gauge.  Replace the screws with three #10-24 1/2" SHCS.  Don't over-torque these so much that you deform the base mount.
+
+![image](https://user-images.githubusercontent.com/3910098/198849143-405a357d-3fa3-4b7f-83a0-dd3badf77235.png)
 
 
