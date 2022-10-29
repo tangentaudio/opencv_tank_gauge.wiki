@@ -12,3 +12,7 @@ The software is primarily written in Python, and is split into distinct processe
 * Home Assistant module (`hass.py`) - Responsible for updating Home Assistant with tank level readings.
 * Web app (`webapp/`) - A very basic Flask/HTML5/Javascript web front end that allows real-time tuning of CV parameters, showing a live camera image, and providing a basic REST API.
 
+### Installation
+
+Jump to the [software installation page](installation) to read about how to set up the software on your Pi.
+
