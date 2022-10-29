@@ -23,10 +23,14 @@ It's best to fully assemble the project before you modify your vial, as the exac
 * [Matte White PLA filament](https://www.amazon.com/dp/B09G8HDL1Q)
 * Alternate color PLA filament (optional, any color - I used dark gray)
 * PETG filament (optional, any color - I used green)
-* M2.5 screws (TBD)
-* M2.5 brass insert nuts (TBD)
+* (Qty 2) M2 x 8mm screws
+* (Qty 2) M2 nuts
+* (Qty 2) M2.5 x 6mm screws
+* (Qty 2) M2.5 washers
+* (Qty 2) M2.5 x 4mm x 3.8mm brass insert nuts
 * (Qty 3) 10-24 x 1/2" socket head cap screws
 * (Qty 6) [12mm x 2mm rare earth magnets](https://www.amazon.com/gp/product/B07BK7SZD3/)
+* [PTFE protective tape, 1/2" wide](https://www.amazon.com/gp/product/B082WS1GCB) or similar (electrical tape OK)
 * Thin EVA foam or similar
 * Cyanoacrylate adhesive (aka super glue)
 * Hot glue (optional)
@@ -118,5 +122,18 @@ Once the Base Mount is installed, slide the Base Cover over the gauge vial.  The
 
 ![image](https://user-images.githubusercontent.com/3910098/198850945-25c706d3-a92d-40cd-a04a-7f2a66c785e0.png)
 
+### Camera Assembly
 
+Collect all of the required parts for the camera assembly.  You should have:
+
+* 3D printed camera mount
+* Official Pi Camera v2.x
+* Pi Zero Flat Flex Cable (6 inch)
+* (Qty 2) M2.5 x 4mm L x 3.8mm dia brass inserts
+* (Qty 2) x 6mm L socket head cap screws
+* (Qty 2) M2.5 washers
+* (Qty 2) M2 x 8mm L socket head cap screws
+* (Qty 2) M2 nuts
+* 
+![image](https://user-images.githubusercontent.com/3910098/198855762-9672e960-ceb5-4430-b231-4b3bb7374941.png)
 
