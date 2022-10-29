@@ -4,6 +4,8 @@
 ## Introduction
 Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists with experience in 3D printing, electronics, and Linux/Pi should be fine.
 
+This project is the original work of Steve Richardson (steve.richardson@makeitlabs.com), and is released under the MIT Open Source license.  It's intended to be useful, educational, and fun.  However, there's no warranty and no guarantee that you won't run your oil tank dry or burn your house down.  If you build this project, it's all on you, bud.
+
 ## Background
 
 First, why would you want or need to read the level of your oil tank? You may also be wondering why anyone would even _have_ an oil tank in their home to begin with?  Home heating oil/fuel oil is an archaic, but popular means of heating homes and making hot water in certain parts of the USA and some other parts of the world.  Yet, it's nearly unheard of in other parts of the country and/or world.  So, where natural gas might be commonly used to produce heat and hot water, many people (particularly in the Northeastern part of the US) use a close cousin to diesel fuel for this purpose.
