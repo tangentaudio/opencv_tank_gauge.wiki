@@ -94,9 +94,7 @@ Start assembly by gluing the lower and mid lid pieces together.  Clean up surfac
 
 ### Install Magnets
 
-![image](https://user-images.githubusercontent.com/3910098/198850354-6371a811-d28f-4141-b923-ad7a55466985.png)
-
-![image](https://user-images.githubusercontent.com/3910098/198850361-4c5d85af-9b7a-4b07-ad36-5cb2355220b0.png)
+![image](https://user-images.githubusercontent.com/3910098/198850354-6371a811-d28f-4141-b923-ad7a55466985.png)  ![image](https://user-images.githubusercontent.com/3910098/198850361-4c5d85af-9b7a-4b07-ad36-5cb2355220b0.png)
 
 Both the Base Mount and the Wall Structure are designed to accept magnets.  The magnets must be installed carefully, observing proper N and S pole orientation between the two parts - ensuring they attract and don't repel each other!  I found it easiest to use a magic marker to mark the poles of my magnets, and also to "test" them frequently by allowing them to stick together before adhering.
 
