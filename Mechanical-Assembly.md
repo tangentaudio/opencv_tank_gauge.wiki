@@ -96,6 +96,10 @@ This part is the only one that needs supports, as there are protruding features 
 
 Start assembly by gluing the lower and mid lid pieces together.  Clean up surfaces after 3D printing and check the fitment.  The proper alignment is flange-to-flange as shown in the image above.  Spread a thin layer of cyanoacrylate adhesive on one piece, and carefully press the two together, being careful to align them properly, and most importantly, to _not glue your fingers together_ with any glue that squeezes out..  All edges, the slot, and holes must line up.  Clamp the parts together and set aside for the adhesive to cure.
 
+If you choose, you can also take advantage of the three holes along the center line, which are sized to take a M2.5 screw.  These can be used for temporary clamping or stay in place.
+
+![image](https://user-images.githubusercontent.com/3910098/198856280-20db038e-06ba-4373-95a5-7344abfbba22.png)
+
 ### Install Magnets
 
 ![image](https://user-images.githubusercontent.com/3910098/198850354-6371a811-d28f-4141-b923-ad7a55466985.png)  ![image](https://user-images.githubusercontent.com/3910098/198850361-4c5d85af-9b7a-4b07-ad36-5cb2355220b0.png)
