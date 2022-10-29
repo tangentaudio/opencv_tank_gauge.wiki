@@ -29,6 +29,7 @@ It's best to fully assemble the project before you modify your vial, as the exac
 * (Qty 6) [12mm x 2mm rare earth magnets](https://www.amazon.com/gp/product/B07BK7SZD3/)
 * Thin EVA foam or similar
 * Cyanoacrylate adhesive (aka super glue)
+* Hot glue (optional)
 
 ## Tools
 
@@ -84,3 +85,23 @@ This part is the only one that needs supports, as there are protruding features 
 ![image](https://user-images.githubusercontent.com/3910098/198837392-1ce3d846-29aa-456c-9d8a-6408a7fa320b.png)
 
 ## Assembly
+
+### Glue Lower- and Mid- Lid Pieces
+
+![image](https://user-images.githubusercontent.com/3910098/198850244-726ae7f9-1ed8-40b0-a650-4433cb601ee9.png)
+
+Start assembly by gluing the lower and mid lid pieces together.  Clean up surfaces after 3D printing and check the fitment.  The proper alignment is flange-to-flange as shown in the image above.  Spread a thin layer of cyanoacrylate adhesive on one piece, and carefully press the two together, being careful to align them properly, and most importantly, to _not glue your fingers together_ with any glue that squeezes out..  All edges, the slot, and holes must line up.  Clamp the parts together and set aside for the adhesive to cure.
+
+### Install Magnets
+
+![image](https://user-images.githubusercontent.com/3910098/198850354-6371a811-d28f-4141-b923-ad7a55466985.png)
+
+![image](https://user-images.githubusercontent.com/3910098/198850361-4c5d85af-9b7a-4b07-ad36-5cb2355220b0.png)
+
+Both the Base Mount and the Wall Structure are designed to accept magnets.  The magnets must be installed carefully, observing proper N and S pole orientation between the two parts - ensuring they attract and don't repel each other!  I found it easiest to use a magic marker to mark the poles of my magnets, and also to "test" them frequently by allowing them to stick together before adhering.
+
+Depending on the accuracy of your 3D printer, you may find the magnets press fit and stay put, or you may find that you need to glue them.  You may also find that you need to carefully enlarge the holes slightly so the magnets fit.
+
+You can use cyanoacrylate glue to secure the magnets to PLA.  A small dab of hot glue is likely a better choice for PETG.  It's critical for the magnets to sit flat in the holes, so take your time with this.
+
+
