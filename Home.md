@@ -14,5 +14,5 @@ The software is primarily written in Python, and is split into distinct processe
 
 ### Installation
 
-Jump to the [software installation page](installation) to read about how to set up the software on your Pi.
+Jump to the [software installation page](Software-Installation) to read about how to set up the software on your Pi.
 
