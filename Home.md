@@ -14,7 +14,8 @@ You will need access to a 3D printer and specific filament to build this project
 Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
 
 ## Software 
-The software is primarily written in Python, and is split into distinct processes that each handle a specific function.  Configuration parameters are stored in a SQLite3 database, and the software modules communicate with each other using Redis.
+
+Software is primarily written in Python, and is intended to run on Raspberry Pi OS on a standard Raspberry Pi Zero W.
 
 ### Details
 
