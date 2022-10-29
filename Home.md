@@ -1,7 +1,15 @@
 # OpenCV Tank Gauge Reader
 
 ## Introduction
-Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-intrusive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists with experience in 3D printing, electronics, and Linux/Pi should be fine.
+Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists with experience in 3D printing, electronics, and Linux/Pi should be fine.
+
+First, why would you want or need to read the level of your oil tank? You may also be wondering why anyone would even _have_ an oil tank in their home to begin with?  Home heating oil/fuel oil is an archaic, but popular means of heating homes and making hot water in certain parts of the USA and some other parts of the world.  Yet, it's nearly unheard of in other parts of the country and/or world.  So, where natural gas might be commonly used to produce heat and hot water, many people (particularly in the Northeastern part of the US) use a close cousin to diesel fuel for this purpose.
+
+Oil is typically delivered to the end user either by customer request, or on a seemingly haphazard "automatic" basis when you're under contract with an oil company.  This automatic method is based on their own algorithms that attempt to determine your usage based on past usage and local weather patterns.  These algorithms are not perfect, and sometimes folks run out.  Oil tanks are typically located in basements, in crawl spaces, or outdoors, and not in places where it's easy or common to check the visual gauge.  So if the oil contract is by request, it's important for the customer to remember to check the tank level frequently and call in an order promptly when it's low.  And even if it's automatic, it's a good idea to check it, because sometimes usage exceeds predicted amounts, and running out is not fun in the middle of the winter.  Running out of oil involves an emergency delivery from the company (sometimes at a premium price), and a fussy re-priming of the oil burner.
+
+Is this the _best_ way to read the level of your oil tank?  _Most assuredly, no._  There are a variety of electronic gauges on the market which replace a classic float gauge.  Generally these use some form of distance sensor (TOF or other method) to measure the distance from the top of the tank down to the oil, and use some math to account for the rounded shape of most tanks and produce a readout.  The downside to these gauges are usually price, and that they involve an invasive change to your fuel oil tank.  Most also lose the basic "at-a-glance" functionality that a classic float gauge provides, and only provide an electronic reading.
+
+But is this a good way to have some fun, build something cool, and maybe learn a little about basic computer vision?  Yes!  If this appeals to you, then maybe this is a project for you.
 
 ## Requirements
 
