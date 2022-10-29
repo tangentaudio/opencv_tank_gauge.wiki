@@ -18,6 +18,8 @@ This module runs in a continuous loop:
 
 ### Web App - [`webapp/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/webapp)
 
+![image](https://user-images.githubusercontent.com/3910098/198847143-81f50328-05a4-46a8-9eef-62e22a0025c9.png)
+
 The web app is built around a Flask back-end and HTML5/JS front-end.  The primary function is to provide a tuning interface, which shows a real-time preview of the camera image and provides various controls to adjust CV processing parameters.  Additionally, a basic REST API is provided to allow query of current gauge level.
 
 The web back-end connects with the SQLite3 database to retrieve and store configuration values.  It also connects with Redis to inject config values, as well as query the current frame and level data.  The back-end provides a basic image streaming endpoint that supplies JPEG-encoded frames to a client on a continuous basis, as they are produced.  An endpoint is also provided which allows the front-end controls to modify configuration parameters, resulting in storage in the SQLite3 database as well as being injected into Redis.
