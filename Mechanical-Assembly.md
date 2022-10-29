@@ -1,3 +1,5 @@
+![Enclosure Rendering](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/mechanical/enclosure.png)
+
 ## Requirements
 
 The mechanical design of this project is only suitable (without modification) for a [Scully Twis-Lok](https://scully.com/product/twis-lok-gauge/) oil tank gauge.
