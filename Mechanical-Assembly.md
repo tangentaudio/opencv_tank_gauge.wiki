@@ -169,3 +169,10 @@ Using the two M2.5 screws and washers, secure the camera assembly to the enclosu
 
 ![image](https://user-images.githubusercontent.com/3910098/198856066-34908a51-3a5e-4d54-843d-174e04019d64.png)
 
+### Vision Lighting
+
+There are no specific alignment or mounting points for the COB LED modules in the design so you can experiment with the exact location to improve lighting for computer vision processing.  The location shown works satisfactorily, though improvements could be made.  Prepare the wiring, heat-shrink and resistor modification of the COB LED modules, and then you are ready to mount them in the bottom of the main enclosure body.  You might consider using something like Blue-Tak or some form of lighter double-sided adhesive before you commit to the stronger adhesive that is included on the back of the COB modules.
+
+![image](https://user-images.githubusercontent.com/3910098/198856444-998ea8e2-da69-422a-b508-491eb7c0c576.png)
+
+The exact positioning of the wiring is not critical, as long as it is not in the way of the camera lens or casting shadows.  The wire will pass through the same slot that the camera cable passes.
