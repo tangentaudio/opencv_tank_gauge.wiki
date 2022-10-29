@@ -2,6 +2,7 @@
 
 * [12mm x 2mm rare earth magnets](https://www.amazon.com/gp/product/B07BK7SZD3/)
 * [Matte White PLA filament](https://www.amazon.com/dp/B09G8HDL1Q)
+* PETG filament (any color)
 * Cyanoacrylate adhesive (Super Glue)
 * M2.5 hardware (TBD)
 
@@ -11,21 +12,43 @@ The custom enclosure requires many hours of 3D printing, but all parts have been
 
 ### Base Mount
 
-This is a part I chose to print in PETG for flexibility and durability, since it is bolted to the oil tank gauge.
+This part is printed in PETG for flexibility and durability, since it is bolted to the oil tank gauge and may see flexing.  You can probably get away with printing it in PLA if you're careful.
 
-![image](https://user-images.githubusercontent.com/3910098/198836519-022221b6-465b-4824-8c5c-2dc80499b9f1.png)
+![image](https://user-images.githubusercontent.com/3910098/198837163-16d03325-284a-40ff-a18a-93486eb6f243.png)
+
 
 ### Base Cover
 
 This is a simple part printed in matte white PLA, which slides over the gauge to cover up the base once the base mount has been installed.
 
-![image](https://user-images.githubusercontent.com/3910098/198836673-9945797e-4772-48f6-bc94-7fa73585e299.png)
+![image](https://user-images.githubusercontent.com/3910098/198837135-cb9e585a-3bcf-4bff-9d3a-ded7489839d0.png)
 
 ### Wall Structure
 
-This is the largest print for the project, but it's a fairly easy one.  This part must be printed in white filament, or you must paint the inside of it white if you use another color.  The interior color is critical because it's a factor for the computer vision and lighting.
+This is the largest print for the project, but it's a fairly easy one.  This part must be printed in white filament, or you must paint the inside of it white if you use another color of PLA.  Don't print it in PETG if you need to paint it.  The interior color is critical because it's a factor for the computer vision and lighting.
 
-![image](https://user-images.githubusercontent.com/3910098/198836746-4bf2faaa-f678-4835-8078-a88649a71311.png)
+Matte filament or paint is best to reduce reflections to attain even lighting.
+
+![image](https://user-images.githubusercontent.com/3910098/198837115-26ccb5c1-c979-47c0-849f-a866b61f8f4c.png)
+
+
+### Lower Lid and Mid Lid
+
+These parts should be printed in the same white PLA as the wall structure above.  The inside of the lower lid should be painted white if you use a different color.  These two parts get glued together with cyanoacrylate adhesive once printed, the flat sides 
+
+![image](https://user-images.githubusercontent.com/3910098/198836969-7d8e00b4-6805-4029-91a9-0261766704a2.png)
+
+### Top Lid
+
+This is another large part, but it's also an easy print.  I chose to print this in a dark color PLA, but almost anything will work.
+
+![image](https://user-images.githubusercontent.com/3910098/198837315-aac2aa96-2562-45f5-8e7b-caa140d65bc8.png)
+
+### Camera Mount
+
+This part is the only one that needs supports, as there are protruding features on the two large sides of the part.  I chose to print this in PETG, but PLA would probably work fine.
+
+![image](https://user-images.githubusercontent.com/3910098/198837392-1ce3d846-29aa-456c-9d8a-6408a7fa320b.png)
 
 
 ### Enclosure Rendering
