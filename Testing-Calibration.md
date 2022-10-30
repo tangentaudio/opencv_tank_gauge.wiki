@@ -26,3 +26,29 @@ Boot the system back up and open the preview page again.  Observe the vertical p
 
 ![image](https://user-images.githubusercontent.com/3910098/198895108-0fe4c5df-4a8f-4bd2-aa8e-34ecdffd52bf.png)
 
+## Tuning
+
+The final step is calibrating the image processing parameters so the algorithm can properly detect the legend lines and the indicator position.  To get started, open a browser window to the tuning page at `http://gauge-reader.local:8080/tune` and you should be greeted with a page that looks similar to this:
+
+![image](https://user-images.githubusercontent.com/3910098/198895320-71335780-1edb-4004-8a3b-cb1202456674.png)
+
+There are about a dozen parameters that you can adjust to configure the computer vision processing.  They are arranged in three groups under the preview image.  From left to right, the groups are:
+
+* Global Settings - White items
+  * Rotate Angle: allows minor corrections to the tilt of the gauge in the overall image by rotating the entire image before processing.
+  * Average Window Size: controls how many level readings are averaged together to make a new value report.
+  * Level Max Deviation: controls how far a single reading may deviate from the others in an averaging window before it is discarded.
+* Indicator Processing - Red items and boxes
+  * Indicator Crop X1, Y1: together these control the upper left corner of the red box, which bounds where the algorithm will try to find the red indicator.
+  * Indicator Crop X2, Y2: together these control the lower right corner of the red box.
+  * Indicator Blur: controls how much blur factor to apply to the masked image, which can aid contour detection for the indicator.
+  * Indicator Threshold Level: sets a threshold that is used to detect the presence of the indicator, shown in white inside the red box.
+* Scale Processing - Green items and boxes
+  * Scale Crop X1, X2: together these control the left and right sides of the green box, which bounds where the algorithm will try to find the scale (tick marks).  The Y values for these bounds are taken from the Indicator Crop Y values above.
+  * Scale Blur: controls the blur factor for the masked image during scale detection.
+  * Scale Threshold Level: sets a threshold used to detect the presence of the indicator, shown in white inside the green box.
+
+
+
+
+
