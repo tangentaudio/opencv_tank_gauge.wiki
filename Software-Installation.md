@@ -84,10 +84,4 @@ If you choose to disable support, the `systemd` service for the Home Assistant m
 
 ## Installation Complete!
 
-That's it, you now have everything installed.  Time to move on to testing and calibration!
-
-
-
-
-
-
+That's it, you now have everything installed.  Time to move on to [testing and calibration](Testing-&-Calibration)!
