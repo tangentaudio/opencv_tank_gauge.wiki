@@ -10,8 +10,10 @@ It's easiest to work with the camera assembly slid to the top of the adjustment 
 
 ![image](https://user-images.githubusercontent.com/3910098/198856444-998ea8e2-da69-422a-b508-491eb7c0c576.png)
 
-If you want to work on your bench instead of near your oil tank, you'll need an item to focus on that's similar size and shape to the gauge vial.  I used a tube of lip balm.
+If you want to focus the camera on your bench instead of near your oil tank, you'll need an item to focus on that's similar size and shape to the gauge vial.  I used a tube of lip balm.  With the camera and electronics connected, you can run the system with the lid off so that the camera can be focused.
 
-With the camera and electronics connected, it should be possible to tip the lid out of the way while the system runs to allow you to focus the camera.
+Assuming you have successfully completed the [software installation](Software-Installation) process, you can pull up a preview image from the camera by opening `http://gauge-reader.local:8080/` in your browser.  You may need to use the IP instead of the local name.  If everything is working right, you should get a camera image in your browser that updates about once per second.  You can use this image to adjust the focus ring.  Take your time and work slowly!  The lens is delicate, and it takes fine movements to get the focus dialed just right.
 
 ![image](https://user-images.githubusercontent.com/3910098/198893751-07dba7f1-5271-4508-9a73-63751fcdc39d.png)
+
+
