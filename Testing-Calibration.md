@@ -16,5 +16,13 @@ Assuming you have successfully completed the [software installation](Software-In
 
 ![image](https://user-images.githubusercontent.com/3910098/198893751-07dba7f1-5271-4508-9a73-63751fcdc39d.png)
 
-Once you are satisfied that you have achieved clear focus on the bench, slide the camera down to approximately the 1/3 height position.  Shut down the Pi by navigating to the URL `http://gauge-reader.local:8080/api/shutdown`, wait a moment, and then you are free move it to your oil tank location.
+Once you are satisfied that you have achieved clear focus on the bench, slide the camera down to approximately the 1/3 height position.  You will set the final height once the unit is installed on your gauge.
+
+Shut down the Pi by navigating to the URL `http://gauge-reader.local:8080/api/shutdown`, wait a moment, and then you are free move it to your oil tank location.
+
+## Set the Camera Height
+
+Boot the system back up and open the preview page again.  Observe the vertical positioning of the image in the preview.  Adjust the camera height so it looks similar to the photo below.  Ideally, you want to see the entire gauge, and not much of the "floor" of the enclosure.  Once it's set to the proper position, tighten the two camera slider screws to lock it in place.
+
+![image](https://user-images.githubusercontent.com/3910098/198895108-0fe4c5df-4a8f-4bd2-aa8e-34ecdffd52bf.png)
 
