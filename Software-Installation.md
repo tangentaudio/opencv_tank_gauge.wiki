@@ -72,6 +72,11 @@ Enter the `opencv_tank_gauge` directory and run the installer script:
 
 On a fast Pi 4 with a good network connection, this script takes a few minutes to run.  It will be much slower on a Pi Zero W.
 
+### Set up Home Assistant Token
+
+Home Assistant requires a [Long-Lived Access Token](https://developers.home-assistant.io/docs/auth_api/#long-lived-access-token) for external software to use its API.  These tokens are created in the Home Assistant web interface by clicking on your account name in the lower left of the navigation panel, and scrolling to the bottom of your profile page.  Click the **Create Token** button, name the token something sensible like _Oil Gauge Reader_ and click OK.  When the token is shown, copy it to your clipboard.
+
+![image](https://user-images.githubusercontent.com/3910098/198889754-b17acb75-a8d8-469c-bbe0-9e5424de9f78.png)
 
 
 
