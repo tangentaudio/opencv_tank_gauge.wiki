@@ -29,34 +29,24 @@ Secondly, the mechanical design is only suitable for a [Scully Twis-Lok](https:/
 
 ## Mechanical
 
-You will need access to a 3D printer and some basic mechanical skills to build this project.
+You will need access to a 3D printer and some basic mechanical skills for this project.
 
-Jump to the [Mechanical Assembly](Mechanical-Assembly) page for more details.
+Jump to the [Mechanical Assembly](Mechanical-Assembly) page for instructions to print and assemble the gauge.
 
 ## Electronics
 
-You will need to do some very basic soldering and wiring for this project.  It's simple enough that a custom circuit board is not needed, but there are a handful of connections that must be made.
+You need to do some basic soldering and wiring for this project.  It's simple enough that a custom circuit board is not needed, but there are a handful of connections that must be made.
 
-Jump to the [Electronics Assembly](Electronics-Assembly) page for more details.
+Read the [Electronics Assembly](Electronics-Assembly) page for instructions.
 
 ## Software 
 
 Software is primarily written in Python, and is intended to run on Raspberry Pi OS.  You won't need to know how to program in Python to use this project, but it won't hurt to have some basic Linux familiarity to get the Pi configured and the software installed.
 
-### Web Interface
+See the [Software Installation](Software-Installation) page to read about how to install the software on your Pi.
 
-Once installed, the software provides a web browser interface to tune/adjust the image processing algorithm.
-
-![image](https://user-images.githubusercontent.com/3910098/198852331-1a2fca58-f6d0-4a33-a3ff-259271601a17.png)
-
-### More Details
-
-Jump to the [Software Details](Software-Details) page to read about how the software is structured.
-
-### Installation
-
-Jump to the [Software Installation](Software-Installation) page to read about how to set up the software on your Pi.
+If you're interested in the technical details of the software or computer vision algorithm, read the [Software Details](Software-Details).
 
 ## Testing & Calibration
 
-Jump to the [Testing & Calibration](Testing-&-Calibration) page to read about how to test and calibrate the gauge reader.
+Once you've got it built and the software is installed, read the [Testing & Calibration](Testing-&-Calibration) page to test and calibrate the gauge reader.
