@@ -43,6 +43,8 @@ Navigate to **Performance Options->GPU Memory** and set the GPU memory to 64MB. 
 
 ![image](https://user-images.githubusercontent.com/3910098/198882609-9f34c10a-5b7e-4f53-8c27-8e6861002454.png)
 
+Save the config and exit back to the command shell.
+
 ## Update
 
 Run the following commands:
