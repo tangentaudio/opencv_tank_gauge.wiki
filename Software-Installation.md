@@ -8,6 +8,7 @@
 * Raspberry Pi 3 or 4 (optional)
 * [Full-Sized HDMI Cable](https://www.adafruit.com/product/608) (Pi 3) or [Micro HDMI Cable](https://www.adafruit.com/product/1322) (Pi 4).
 * [Pi 4 power supply](https://www.adafruit.com/product/4298) (optional if using Pi 4 for installation).
+* [Standard Pi camera flex cable](https://www.adafruit.com/product/1646) (optional for testing camera on faster Pi)
 
 The installation process is much faster if you can use a spare Pi 3 or Pi 4 with more memory and more cores.  The Pi Zero W is single-core, limited to 512MB RAM, and quite sluggish for basic operations.  However, if all you have is the Pi Zero W, you can still install everything as long as you're patient.
 
@@ -62,12 +63,9 @@ Clone the Git repository with the following command:
 
 `git clone https://github.com/tangentaudio/opencv_tank_gauge.git`
 
+## Run the Installer
 
-## Install Prerequisites
 
-## Create Database
-
-## Install Services
 
 
 
