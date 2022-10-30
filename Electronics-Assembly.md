@@ -18,8 +18,16 @@ You will need the following items.  Note that many of the items are generic and 
 
 The COB LED modules have surface-mount current limiting resistors on them.  As shipped, mine were 15 ohm, making the panels blindingly bright and very power hungry.  Remove the stock resistors and replace with 150 ohm to significantly reduce brightness and current draw.
 
-Desolder the existing power leads from the COB modules.  Cut four lengths of red and black wire - 2 inches and 6 inches. Strip all ends about 1/4 inch.  Twist the long and short red leads together and solder.  Repeat the same for the black.  Tin the remaining ends of the wires.   Solder the short leads to one COB module, and the twisted junction to the other.  Ensure you connect the red wires to the POSITIVE(+) and the black to the NEGATIVE(-).
+Desolder the existing power leads from the COB modules.  Cut four lengths of red and black wire - 2 inches and 6 inches. Strip all ends about 1/4 inch.  Twist the long and short red leads together and solder.  Repeat the same for the black.  Tin the remaining ends of the wires.   Solder the short leads to one COB module, and the twisted junction to the other.  Ensure you connect the red wires to the POSITIVE(+) and the black to the NEGATIVE(-).  Apply a short length of heat shrink tubing to the long wires and shrink it close to the COB modules.
+
+![image](https://user-images.githubusercontent.com/3910098/198897520-f01f635f-be05-4928-ba9c-7488e91d3916.png)
 
 Use a bench power supply or other means to test the pair of COB modules by applying 12V to the new wiring and ensure both light up as expected.
 
+## Wire the DC-DC converter module
 
+Cut a small piece of prototyping perfboard and solder the input and output pins of the DC-DC converter module through the board using stripped wire or cut component legs.  They won't line up with the 0.1" headers, but you can get pretty close.  You should end up with something similar to below.
+
+![image](https://user-images.githubusercontent.com/3910098/198897505-c4786dc4-47b7-404b-85eb-5235ad156c5d.png)
+
+The end result needs to fit on the standoffs of the 3D printed lid component.  The standoffs are located on 0.1" spacings, making it easy to drill out a couple of the holes of the perfboard for mounting.
