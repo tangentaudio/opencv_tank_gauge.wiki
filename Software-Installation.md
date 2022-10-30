@@ -39,11 +39,29 @@ Go to **Interface Options->Legacy Camera** and select **Yes**.  This is necessar
 
 ### Reduce GPU Memory
 
+Navigate to **Performance Options->GPU Memory** and set the GPU memory to 64MB.  This will free up some valuable RAM on the constrained Pi Zero W.  Note that you can't go lower than this, as camera support uses the GPU and requires 64MB to work.
+
+![image](https://user-images.githubusercontent.com/3910098/198882609-9f34c10a-5b7e-4f53-8c27-8e6861002454.png)
+
+## Update
+
+Run the following commands:
+
+* `sudo apt update`
+* `sudo apt upgrade`
+
+This will update the system, and usually takes a minute or two.
+
+Raspberry Pi OS Lite has very little installed by default.  Start by installing `git` with `sudo apt install git`
+
+## Clone Repository
+
+Clone the Git repository with the following command:
+
+`git clone https://github.com/tangentaudio/opencv_tank_gauge.git`
 
 
 ## Install Prerequisites
-
-## Clone Repository
 
 ## Create Database
 
