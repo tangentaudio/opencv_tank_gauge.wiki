@@ -12,8 +12,9 @@ It's easiest to work with the camera assembly slid to the top of the adjustment 
 
 If you want to focus the camera on your bench instead of near your oil tank, you'll need an item to focus on that's similar size and shape to the gauge vial.  I used a tube of lip balm.  With the camera and electronics connected, you can run the system with the lid off so that the camera can be focused.
 
-Assuming you have successfully completed the [software installation](Software-Installation) process, you can pull up a preview image from the camera by opening `http://gauge-reader.local:8080/` in your browser.  You may need to use the IP instead of the local name.  If everything is working right, you should get a camera image in your browser that updates about once per second.  You can use this image to adjust the focus ring.  Take your time and work slowly!  The lens is delicate, and it takes fine movements to get the focus dialed just right.
+Assuming you have successfully completed the [software installation](Software-Installation) process, you can pull up a preview image from the camera by opening `http://gauge-reader.local:8080/` in your browser.  You may need to use the IP instead of the local name.  If everything is working right, you should get a camera image in your browser that updates about once per second.  You will also see red and green boxes on the image, which you can ignore for now.  Use the image to adjust the focus ring.  Take your time and work slowly!  The lens is delicate, and it takes fine movements to get the focus dialed just right.
 
 ![image](https://user-images.githubusercontent.com/3910098/198893751-07dba7f1-5271-4508-9a73-63751fcdc39d.png)
 
+Once you are satisfied that you have achieved clear focus on the bench, slide the camera down to approximately the 1/3 height position.  Shut down the Pi by navigating to the URL `http://gauge-reader.local:8080/api/shutdown`, wait a moment, and then you are free move it to your oil tank location.
 
