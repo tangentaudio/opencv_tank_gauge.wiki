@@ -15,9 +15,13 @@ The installation process is much faster if you can use a spare Pi 3 or Pi 4 with
 
 Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to install Raspberry Pi OS **Lite 32-bit** on a micro SD card.  It's important to install the 32-bit version, as there are some incompatibilities with the 64-bit version of the OS and the dependencies used in this project.  You also want to be sure to use the _Lite_ version, which removes the X desktop.
 
-![image](https://user-images.githubusercontent.com/3910098/198878322-6999b660-1997-4a2e-b94a-e5725645fa3a.png)
+One of the major benefits of using the Pi Imager software is that it offers configuration of several key settings before flashing the card.  This can allow the Pi to boot up and join a network without having a keyboard and monitor connected.
 
-The writing process should be fairly quick, as the Lite OS is quite small.  Once completed, safely eject the card from your PC and install it into the Pi that you will use for installation.
+Configure the image similar to below, but make sure to set your correct wifi SSID/password.
+
+![image](https://user-images.githubusercontent.com/3910098/198881107-346e6ba0-0c77-42c3-993d-15807b3a2e01.png)
+
+Once you've got things configured, write the image.  The writing process should be fairly quick, as the Lite OS is quite small.  Once completed, safely eject the card from your PC and install it into the Pi that you will use for installation.
 
 ## Configure Basic System Settings
 
