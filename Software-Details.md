@@ -16,6 +16,34 @@ This module runs in a continuous loop:
 * Injects a JPEG-encoded tuning preview image into Redis every frame showing detected regions and other helpful data
 * Publishes messages on Redis using the pub-sub mechanism to alert other modules that a new preview frame and/or level data are available
 
+## Computer Vision Pipeline
+
+* Capture a frame from the camera
+* Rotate the image to account for physical skew of the camera and gauge [configurable]
+* Rotate the image 180 degrees, because the camera is installed upside down
+* Scale Markings
+  * Crop a rectangle to find the scale markings [configurable]
+  * Convert the cropped scale image to grayscale
+  * Blur the grayscale image [configurable]
+  * Perform a threshold operation on the blurred image to find the scale markings [configurable]
+  * Invert the threshold scale image
+  * Find contours that represent the scale markings (should be exactly five)
+* Level Indicator
+  * Crop a rectangle to find the indicator [configurable]
+  * Convert the cropped image to HSV colorspace
+  * Create a masked image by checking if pixels are in the red color range
+  * Blur the masked image [configurable]
+  * Convert the blurred image to grayscale
+  * Perform a threshold operation on the grayscale image to find the indicator [configurable]
+  * Find the contour that represents the indicator (should be exactly one)
+* Calculate level using the detected contours and linear interpolation
+  * A bounding box for each contour is calculated, and 1/2 of the height (middle of the box) is used as the position of that object
+  * The contours of the scale markings are associated with values of 100%, 75%, 50%, 25% and 0% based on their sorted Y position
+  * A linear interpolation generates a percentage level based on the position of the indicator bounding boxes relative to the scale bounding boxes
+
+
+
+
 ### Web App - [`webapp/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/webapp)
 
 ![image](https://user-images.githubusercontent.com/3910098/198847143-81f50328-05a4-46a8-9eef-62e22a0025c9.png)
