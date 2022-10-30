@@ -64,4 +64,6 @@ If the algorithm is detecting the required contours properly, the preview displa
 
 The preview also shows some other helpful information, as long as all contours are detected.  The column of numbers of the left fills in a new reading every frame, and represents the raw values in the averaging window.  The column directly to the right represents the last averaging window _with the outliers removed_, so it may be shorter than the configured averaging window.  The numbers on the right of the image represent the last mean, standard deviation, and averaged value (with outliers removed).
 
-This informational display can be used to see how stable your readings are, and give you some indication of whether you need to do more tuning or make lighting adjustments.
+This informational display can be used to see how stable your readings are, and give you some indication of whether you need to do more tuning or make lighting adjustments.  Below shows my system, tuned to produce stable level readings.
+
+![image](https://user-images.githubusercontent.com/3910098/198896642-6c4641ba-7882-49be-9993-07870aa4a215.png)
