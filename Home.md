@@ -13,7 +13,7 @@ Oil is typically delivered to the end user either by customer request, or on a s
 
 ## Justification
 
-Some oil companies have hopped on the bandwagon of electronic sensing and remote reporting of tank levels to improve this situation, but it seems to be the exception rather than the rule.  Oil companies tend to be low-tech in nature, and troubleshooting electronic devices and IT issues is not their forte.
+Some oil companies have hopped on the bandwagon of electronic sensing and remote reporting of tank levels to improve this situation, but it seems to be the exception rather than the rule.  Oil companies tend to be low-tech in nature - slinging dinosaur juice is their business, not troubleshooting electronic devices and IT issues.
 
 This DIY project uses a $5 Raspberry Pi with WiFi and a tiny video camera to "read" the oil tank gauge level, using basic computer vision techniques.  It provides the level reading to Home Assistant, where the Home Assistant app can show the oil level on screen at a glance, from anywhere.  Home Assistant can also be configured to generate push notifications or make voice assistant (e.g. Alexa, Google Home) announcements if the oil level has fallen to a low level.
 
