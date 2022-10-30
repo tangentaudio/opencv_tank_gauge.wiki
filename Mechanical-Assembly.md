@@ -176,3 +176,19 @@ There are no specific alignment or mounting points for the COB LED modules in th
 ![image](https://user-images.githubusercontent.com/3910098/198856444-998ea8e2-da69-422a-b508-491eb7c0c576.png)
 
 The exact positioning of the wiring is not critical, as long as it is not in the way of the camera lens or casting shadows.  The wire will pass through the same slot that the camera cable passes.
+
+### Cables and Boards
+
+After you have spent some time tuning and positioning the camera, you're ready to put the system together completely.  Pass the cables through the slot in the lower lid sections as shown.
+
+![image](https://user-images.githubusercontent.com/3910098/198856778-4d88047d-34e1-4ae9-9c3a-dc91bc41f42a.png)
+
+Connect the loose end of the camera cable to the Raspberry Pi camera connector.  Again, do some Googling if you're unsure how to deal with these flat flex style connectors.  Once the camera cable is secure, mount the Pi to the bosses using two M2.5 screws as shown.  Keep the camera cable low and push the slack inside the enclosure body.
+
+![image](https://user-images.githubusercontent.com/3910098/198856801-2a66570a-8112-40f3-8bd2-3b70747c0047.png)
+
+Lastly, mount the DC-DC converter board that you assembled earlier using two M2.5 screws.  Solder the COB LED wiring to the output, and neatly route the 5V supply wiring back to the Pi.
+
+![image](https://user-images.githubusercontent.com/3910098/198856828-2ec78235-7888-4fd6-98a8-d164d18d55b7.png)
+
+
