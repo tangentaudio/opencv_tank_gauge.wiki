@@ -78,6 +78,12 @@ Home Assistant requires a [Long-Lived Access Token](https://developers.home-assi
 
 ![image](https://user-images.githubusercontent.com/3910098/198889754-b17acb75-a8d8-469c-bbe0-9e5424de9f78.png)
 
+The final step of the installer script is to ask if you want to enable the Home Assistant integration.  If you answer _y_, the `nano` text editor will open, allowing you to paste your token and save it (use *Ctrl-X* to save).  Be sure not to add any newlines or other text when you paste your token.  If the token looks to be the wrong length, the script will loop and allow you to edit your mistake.
+
+If you choose to disable support, the `systemd` service for the Home Assistant module will be disabled.
+
+
+
 
 
 
