@@ -202,4 +202,4 @@ Once soldered _and tested_, you can push the LED boards the rest of the way into
 
 ![image](https://user-images.githubusercontent.com/3910098/198857013-fe06d0e4-025a-417c-928b-fe11429c9585.png)
 
-You can also install the optional diffuser at this time.
+You can also install the optional diffuser at this time, by sliding it into the slot in front of the LEDs (as seen already installed, above).
