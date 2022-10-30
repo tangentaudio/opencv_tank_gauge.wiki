@@ -57,3 +57,6 @@ Jump to the [Software Details](Software-Details) page to read about how the soft
 
 Jump to the [Software Installation](Software-Installation) page to read about how to set up the software on your Pi.
 
+## Testing & Calibration
+
+Jump to the [Testing & Calibration](Testing-Calibration) page to read about how to test and calibrate the gauge reader.
