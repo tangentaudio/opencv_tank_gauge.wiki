@@ -198,7 +198,7 @@ The RGB LED boards should be soldered end-to-end first, and the data/power wirin
 
 ![image](https://user-images.githubusercontent.com/3910098/198857001-84e7c1da-2ad5-429d-a299-3709ed74d961.png)
 
-Once soldered _and tested_, you can push the LED boards the rest of the way into the slots and tidy up the wiring as below.
+Once soldered _and tested_, you can push the LED boards the rest of the way into the slots and tidy up the wiring as below.  Don't skip the testing, as this is likely your last chance to easily remove the boards without destroying the 3D print to get them out.
 
 ![image](https://user-images.githubusercontent.com/3910098/198857013-fe06d0e4-025a-417c-928b-fe11429c9585.png)
 
