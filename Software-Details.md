@@ -41,9 +41,6 @@ This module runs in a continuous loop:
   * The contours of the scale markings are associated with values of 100%, 75%, 50%, 25% and 0% based on their sorted Y position
   * A linear interpolation generates a percentage level based on the position of the indicator bounding boxes relative to the scale bounding boxes
 
-
-
-
 ### Web App - [`webapp/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/webapp)
 
 ![image](https://user-images.githubusercontent.com/3910098/198847143-81f50328-05a4-46a8-9eef-62e22a0025c9.png)
@@ -55,6 +52,10 @@ The web back-end connects with the SQLite3 database to retrieve and store config
 Because the CV module continuously refreshes configuration values from Redis, the end result is that changes made on the tuning page are reflected in short order, and updated results can be seen on the preview image within a frame or two of making a change.  This makes it a relatively intuitive process to tune the computer vision parameters.
 
 See the [Tuning Page](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Testing-&-Calibration#tuning) for more detail on how the tuning process works.
+
+#### CAVEAT - NO SECURITY!
+
+There is zero security on the web app.  Zero, zilch, none.  Maybe I will add some basic auth at some point, but for now, this is best suited to a network that you fully trust and control.
 
 #### Web Endpoints and API
 
