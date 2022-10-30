@@ -37,7 +37,7 @@ Use a bench power supply or other means to test the pair of COB modules by apply
 
 This is an optional step, but it helps tidy up the electronics.  If you choose not to mount the converter, consider sleeving it with a piece of large heat shrink tubing instead.
 
-Cut a small piece of prototyping perfboard and solder the input and output pins of the DC-DC converter module through the board using stripped wire or cut component legs.  They won't line up with the 0.1" headers, but you can get pretty close.  The end result needs to fit on the standoffs of the 3D printed lid component.  The standoffs are located on 0.1" spacings, making it easy to drill out a couple of the holes of the perfboard for mounting.  You should end up with something similar to below.
+Cut a small piece of prototyping perfboard and solder the input and output pins of the DC-DC converter module through the board using stripped wire or cut component legs.  They won't line up with the 0.1" holes in the perfboard, but you can get pretty close by bending the wires.  The end result needs to fit on the standoffs of the 3D printed lid component.  The standoffs are located on 0.1" spacings, making it easy to drill out a couple of the holes of the perfboard for mounting.  You should end up with something similar to below.
 
 ![image](https://user-images.githubusercontent.com/3910098/198897505-c4786dc4-47b7-404b-85eb-5235ad156c5d.png)
 
