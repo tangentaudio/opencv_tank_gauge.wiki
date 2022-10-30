@@ -56,6 +56,30 @@ Because the CV module continuously refreshes configuration values from Redis, th
 
 See the [Tuning Page](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Testing-&-Calibration#tuning) for more detail on how the tuning process works.
 
+#### Web Endpoints and API
+
+Human-usable endpoints:
+* `/` - realtime streaming preview image with no controls
+* `/tune` - tuning page with realtime streaming preview and tuning controls
+
+REST API endpoints:
+
+* `/api/set_config_value?id=KEY?value=VALUE` - Sets a config _KEY_ to specified _VALUE_.  See the [database schema](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/db/schema.sql) for valid config keys and ranges.
+* `/api/shutdown?type=TYPE` - Powers down or reboots the system depending on _TYPE_ (`reboot` or `halt`)
+* `/api/get_level` - Returns JSON data containing the last updated level and update time.
+
+> ```
+> {
+>   "level": 67.9,
+>   "update_time": "2022-10-30 16:42:04.452717"
+> }
+> ```
+
+
+Internal endpoints include:
+* `/video_feed` provides the contents for an `<IMG/>` tag, containing streamed JPG data.  Used by the preview and tuning pages.
+
+
 ### Display module - [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/display.py)
 
 ![image](https://user-images.githubusercontent.com/3910098/198847533-4a220e9f-59e9-44fc-b9a3-c617c91fe058.png)
