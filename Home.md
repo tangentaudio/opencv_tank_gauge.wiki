@@ -59,4 +59,4 @@ Jump to the [Software Installation](Software-Installation) page to read about ho
 
 ## Testing & Calibration
 
-Jump to the [Testing & Calibration](Testing-Calibration) page to read about how to test and calibrate the gauge reader.
+Jump to the [Testing & Calibration](Testing-&-Calibration) page to read about how to test and calibrate the gauge reader.
