@@ -24,12 +24,11 @@ Configure as below, but be sure to set your correct wifi SSID/password.  Also be
 
 Once you've got things configured, write the image.  The writing process should be fairly quick, as the Lite OS is quite small.  Once completed, safely eject the card from your PC and install it into the Pi that you will use for installation.
 
-## Configure Basic System Settings
+## Configure System Settings
 
 With the keyboard and monitor plugged into the Pi, power it up and wait for it to boot.
 
-The system will boot, and reboot a couple of times while it does the initial configuration.  You should now be able to SSH into the Pi using the hostname `gauge-reader.local`
-
+The system will boot, and reboot a couple of times while it does the initial configuration.  You should now be able to SSH into the Pi using the hostname `gauge-reader.local`.  If you can't connect, you may need to log into the console of the Pi and check connectivity.  The `ip a` command will tell you the current IP address of the device.
 
 Run `sudo raspi-config`.  For full documentation of this program, see [the official `raspi-config` documentation](https://www.raspberrypi.com/documentation/computers/configuration.html)
 
@@ -44,18 +43,18 @@ Navigate to **Performance Options->GPU Memory** and set the GPU memory to 64MB. 
 
 ![image](https://user-images.githubusercontent.com/3910098/198882609-9f34c10a-5b7e-4f53-8c27-8e6861002454.png)
 
-Save the config and exit back to the command shell.
+Save the config and exit back to the command shell.  It should ask you to reboot after saving your changes.
 
 ## Update
 
-Run the following commands:
+After the reboot, log back in via SSH and run the following commands:
 
 * `sudo apt update`
 * `sudo apt upgrade`
 
-This will update the system, and usually takes a minute or two.
+This will update the system, and may take a few minutes.
 
-Raspberry Pi OS Lite has very little installed by default.  Start by installing `git` with `sudo apt install git`
+Raspberry Pi OS Lite has very little installed by default.  Get things rolling by installing `git` with `sudo apt install git`.
 
 ## Clone Repository
 
@@ -64,6 +63,14 @@ Clone the Git repository with the following command:
 `git clone https://github.com/tangentaudio/opencv_tank_gauge.git`
 
 ## Run the Installer
+
+The repository has an install script which will install all of the remaining prerequisites via `apt`, set up a Python virtual environment with all of the required Python modules, create the SQLite3 database, and install `systemd` services that will run the various components of the system.
+
+Enter the `opencv_tank_gauge` directory and run the installer script:
+
+`./install.sh`
+
+On a fast Pi 4 with a good network connection, this script takes a few minutes to run.  It will be much slower on a Pi Zero W.
 
 
 
