@@ -26,6 +26,8 @@ The web back-end connects with the SQLite3 database to retrieve and store config
 
 Because the CV module continuously refreshes configuration values from Redis, the end result is that changes made on the tuning page are reflected in short order, and updated results can be seen on the preview image within a frame or two of making a change.  This makes it a relatively intuitive process to tune the computer vision parameters.
 
+See the [Tuning Page](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Testing-&-Calibration#tuning) for more detail on how the tuning process works.
+
 ### Display module - [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/display.py)
 
 ![image](https://user-images.githubusercontent.com/3910098/198847533-4a220e9f-59e9-44fc-b9a3-c617c91fe058.png)
@@ -44,6 +46,7 @@ This module runs in a continuous loop:
 
 This module is responsible for updating Home Assistant with new tank level readings when they are published.  It simply subscribes to the appropriate channel via Redis and waits for update messages.  Whenever a new value is available, it uses the Home Assistant API to update a tank level sensor entity within Home Assistant.
 
-This module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  At the moment, it is stored in a file, `clients/token.hass`.
+This module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  At the moment, it is stored in a file, `clients/token.hass`.  The [Installation Script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#set-up-home-assistant-token) guides you through installing the token during setup.
+
 
 
