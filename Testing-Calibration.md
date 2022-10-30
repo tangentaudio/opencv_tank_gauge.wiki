@@ -1,0 +1,17 @@
+## Focus the Camera
+
+The Raspberry Pi Camera v2 is a fixed-focus camera, and it comes from the factory focused at infinity, which is no good for close-up objects like our gauge.  The Pi camera can, however, be refocused with a little care and a pair of tweezers or other small tool.  
+
+![image](https://user-images.githubusercontent.com/3910098/198893555-ab27396c-f5d3-43e0-9acf-6b835b7661da.png)
+
+The inner element of the lens can be turned, which in turn moves the lens closer or further away from the sensor, changing the focus of the optical system.  Most of the Pi cameras come set and lightly glued, so turning the lens initially will take a bit of force to break the glue bond.
+
+It's easiest to work with the camera assembly slid to the top of the adjustment slot on the rear of the enclosure body.  This way, the focus ring is easily accessible with tweezers.
+
+![image](https://user-images.githubusercontent.com/3910098/198856444-998ea8e2-da69-422a-b508-491eb7c0c576.png)
+
+If you want to work on your bench instead of near your oil tank, you'll need an item to focus on that's similar size and shape to the gauge vial.  I used a tube of lip balm.
+
+With the camera and electronics connected, it should be possible to tip the lid out of the way while the system runs to allow you to focus the camera.
+
+![image](https://user-images.githubusercontent.com/3910098/198893751-07dba7f1-5271-4508-9a73-63751fcdc39d.png)
