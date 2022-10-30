@@ -35,13 +35,13 @@ Run `sudo raspi-config`.  For full documentation of this program, see [the offic
 ### Enable Legacy Camera
 Go to **Interface Options->Legacy Camera** and select **Yes**.  This is necessary for the software to access the Raspberry Pi Camera. 
 
-![image](https://user-images.githubusercontent.com/3910098/198881541-dba8b457-ba98-47e8-8db1-27a4e4ed0cf0.png)
+![image](https://user-images.githubusercontent.com/3910098/198891166-28765a41-8f6c-413b-852b-1d93f4319a36.png)
 
 ### Reduce GPU Memory
 
 Navigate to **Performance Options->GPU Memory** and set the GPU memory to 64MB.  This will free up some valuable RAM on the constrained Pi Zero W.  Note that you can't go lower than this, as camera support uses the GPU and requires 64MB to work.
 
-![image](https://user-images.githubusercontent.com/3910098/198882609-9f34c10a-5b7e-4f53-8c27-8e6861002454.png)
+![image](https://user-images.githubusercontent.com/3910098/198891182-210e73b9-67cf-4ccf-ae98-d827ba60280f.png)
 
 Save the config and exit back to the command shell.  It should ask you to reboot after saving your changes.
 
