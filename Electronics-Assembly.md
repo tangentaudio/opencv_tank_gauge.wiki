@@ -52,4 +52,4 @@ After mechanical assembly, you can solder the COB LED wires to the DC-DC outputs
 
 Carefully align the rear of two neopixel sticks so that DIN is adjacent to DOUT.  Using four small lengths of jumper wire, solder the boards together.  Prepare a 3-conductor wire harness (red, black and yellow suggested) to carry 5V, GND and DATA to the NeoPixel sticks.  You may choose to also include a mating 3 pin connector and plug to make it easier to remove the top lid containing the NeoPixels.  The wire harness must be long enough to reach from the bottom part of the upper lid, to the Pi board, but not have so much extra wire that it's difficult to assemble the lid.
 
-See the [NeoPixel Mechanical Installation](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#neopixel-installation) section for better detail on wire routing and order of assembly.
+Observe the wiring diagram for correct pin connections from the NeoPixels to the Raspberry Pi, and see the [NeoPixel Mechanical Installation](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#neopixel-installation) section for better detail on wire routing and order of assembly.
