@@ -82,6 +82,9 @@ The final step of the installer script is to ask if you want to enable the Home 
 
 If you choose to disable support, the `systemd` service for the Home Assistant module will be disabled.
 
+## Installation Complete!
+
+That's it, you now have everything installed.  Time to move on to testing and calibration!
 
 
 
