@@ -25,7 +25,7 @@ It's best to fully assemble the project before you modify your vial, as the exac
 * PETG filament (optional, any color - I used green)
 * (Qty 2) M2 x 8mm screws
 * (Qty 2) M2 nuts
-* (Qty 2) M2.5 x 6mm screws
+* (Qty 6) M2.5 x 6mm screws
 * (Qty 2) M2.5 washers
 * (Qty 2) M2.5 x 4mm x 3.8mm brass insert nuts
 * (Qty 3) 10-24 x 1/2" socket head cap screws
