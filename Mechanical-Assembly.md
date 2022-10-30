@@ -192,3 +192,14 @@ Lastly, mount the DC-DC converter board that you assembled earlier using two M2.
 ![image](https://user-images.githubusercontent.com/3910098/198856828-2ec78235-7888-4fd6-98a8-d164d18d55b7.png)
 
 
+### NeoPixel Installation
+
+The RGB LED boards should be soldered end-to-end first, and the data/power wiring ready to go.  Be certain they are well-aligned, as misalignment will cause them to bind up when installing.  Make sure the *data out* end of the LED boards is the first to go into the slot.  Carefully push the LED boards into the slot.  There may be some resistance due to tight tolerances - you can try cleaning up the edges of the RGB boards a bit by sanding or scraping with a knife, but be careful.  Before the boards are fully seated, feed the wiring through the hole near the top of the lid (the side with the "OpenCV" logo).  Solder the wires onto the *data input* and power pins.
+
+![image](https://user-images.githubusercontent.com/3910098/198857001-84e7c1da-2ad5-429d-a299-3709ed74d961.png)
+
+Once soldered _and tested_, you can push the LED boards the rest of the way into the slots and tidy up the wiring as below.
+
+![image](https://user-images.githubusercontent.com/3910098/198857013-fe06d0e4-025a-417c-928b-fe11429c9585.png)
+
+You can also install the optional diffuser at this time.
