@@ -16,7 +16,7 @@ This module runs in a continuous loop:
 * Injects a JPEG-encoded tuning preview image into Redis every frame showing detected regions and other helpful data
 * Publishes messages on Redis using the pub-sub mechanism to alert other modules that a new preview frame and/or level data are available
 
-## Computer Vision Pipeline
+#### Computer Vision Pipeline
 
 * Capture a frame from the camera
 * Rotate the image to account for physical skew of the camera and gauge [configurable]
