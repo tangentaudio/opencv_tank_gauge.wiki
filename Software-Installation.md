@@ -17,7 +17,7 @@ Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to install Rasp
 
 One of the major benefits of using the Pi Imager software is that it offers configuration of several key settings before flashing the card.  This can allow the Pi to boot up and join a network without having a keyboard and monitor connected.  To access these configuration settings, click the ⚙️ icon in the lower right.
 
-Configure the image similar to below, but make sure to set your correct wifi SSID/password.
+Configure as below, but be sure to set your correct wifi SSID/password.  Also be sure to pick a memorable account password.
 
 ![image](https://user-images.githubusercontent.com/3910098/198881107-346e6ba0-0c77-42c3-993d-15807b3a2e01.png)
 
@@ -27,20 +27,17 @@ Once you've got things configured, write the image.  The writing process should 
 
 With the keyboard and monitor plugged into the Pi, power it up and wait for it to boot.
 
-The installer will prompt to select the keyboard type, and then ask to create a user account.  Set up an account called `gauge` with a password that you will remember.
+The system will boot, and reboot a couple of times while it does the initial configuration.  You should now be able to SSH into the Pi using the hostname `gauge-reader.local`
 
-The installer will finish and provide a login prompt.  Log in with the `gauge` account you just created.
 
 Run `sudo raspi-config`.  For full documentation of this program, see [the official `raspi-config` documentation](https://www.raspberrypi.com/documentation/computers/configuration.html)
 
-Configure the following options:
-* Wireless LAN - System Options->Wireless LAN
-* Hostname - change to `gauge-reader` or something similar
-* Enable network at boot option
-* Enable SSH - Interface Options->SSH
-* Enable Legacy Camera support - Interface Options->Legacy Camera
-* Expand filesystem
+### Enable Legacy Camera
+Go to **Interface Options->Legacy Camera** and select **Yes**.  This is necessary for the software to access the Raspberry Pi Camera. 
 
+![image](https://user-images.githubusercontent.com/3910098/198881541-dba8b457-ba98-47e8-8db1-27a4e4ed0cf0.png)
+
+### Reduce GPU Memory
 
 
 
