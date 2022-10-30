@@ -56,7 +56,7 @@ There are about a dozen parameters that you can adjust to configure the computer
 2. _Set the crop location for the scale._  It's preferable for it to be a narrow sliver of the overall gauge width.  I use the far right side of the gauge window.
 3. _Tweak the rotation angle if necessary._  With the bounding boxes over the gauge, it should be more obvious if the camera view is slightly tilted. If you make drastic angle adjustments, you might need to go back to steps 1 and 2.
 4. _Set the threshold for the indicator._  Low numbers make it more sensitive. If a relatively stable white overlay is shown directly over the physical indicator within the red bounding box, the calibration is correct.
-5. _Set the threshold for the scale._  Low numbers make it more sensitive.  You want the five indicator lines to be cleanly detected and shown in white within the green bounding box.  
+5. _Set the threshold for the scale._  Low numbers make it less sensitive (opposite to above).  You want the five indicator lines to be cleanly detected and shown in white within the green bounding box.  
 6. _Tweak the blur factors for both the indicator and the scale._  Experiment with these values to see if they help produce more solid-looking white detection areas within the red and green bounding boxes.
 7. Generally you can leave the average window size and the max deviation values alone.
 
