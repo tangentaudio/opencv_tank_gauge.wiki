@@ -35,14 +35,21 @@ Use a bench power supply or other means to test the pair of COB modules by apply
 
 ## Mount the DC-DC converter module
 
+This is an optional step, but it helps tidy up the electronics.  If you choose not to mount the converter, consider sleeving it with a piece of large heat shrink tubing instead.
+
 Cut a small piece of prototyping perfboard and solder the input and output pins of the DC-DC converter module through the board using stripped wire or cut component legs.  They won't line up with the 0.1" headers, but you can get pretty close.  The end result needs to fit on the standoffs of the 3D printed lid component.  The standoffs are located on 0.1" spacings, making it easy to drill out a couple of the holes of the perfboard for mounting.  You should end up with something similar to below.
 
 ![image](https://user-images.githubusercontent.com/3910098/198897505-c4786dc4-47b7-404b-85eb-5235ad156c5d.png)
 
-With a voltmeter attached to the output of the DC-DC converter, apply 5V to the input and adjust the potentiometer until the output is 12V.
 
 ## Wire the DC-DC converter
 
-Using short lengths of red and black wire, connect the DC-DC input to the Raspberry Pi 5V and GND lines respectively, as shown in the wiring diagram.
+Using short lengths of red and black wire, connect the DC-DC input to the Raspberry Pi 5V and GND lines respectively, as shown in the wiring diagram.  With a voltmeter attached to the output of the DC-DC converter, apply power to the Pi and adjust the potentiometer until the DC-DC output is 12V.
 
+After mechanical assembly, you can solder the COB LED wires to the DC-DC outputs, observing polarity of course.
 
+## Wire the RGB NeoPixel Sticks
+
+Carefully align the rear of two neopixel sticks so that DIN is adjacent to DOUT.  Using four small lengths of jumper wire, solder the boards together.  Prepare a 3-conductor wire harness (red, black and yellow suggested) to carry 5V, GND and DATA to the NeoPixel sticks.  You may choose to also include a mating 3 pin connector and plug to make it easier to remove the top lid containing the NeoPixels.  The wire harness must be long enough to reach from the bottom part of the upper lid, to the Pi board, but not have so much extra wire that it's difficult to assemble the lid.
+
+See the [NeoPixel Mechanical Installation](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Mechanical-Assembly#neopixel-installation) section for better detail on wire routing and order of assembly.
