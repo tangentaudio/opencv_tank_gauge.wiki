@@ -2,6 +2,11 @@
 
 ![image](https://user-images.githubusercontent.com/3910098/198899416-05c136d3-f2fa-4a3b-9313-5023e88eaccf.png)
 
+## Raspberry Pi Zero W Pinout
+
+![image](https://user-images.githubusercontent.com/3910098/198899490-5ad49d3b-08f3-412a-854f-ad8e438c7ed1.png)
+
+
 ## Bill of Material
 
 You will need the following items.  Note that many of the items are generic and available from many sources like eBay, AliExpress, Amazon, etc.
