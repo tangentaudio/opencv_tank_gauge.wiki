@@ -1,7 +1,6 @@
 ## Wiring Diagram
 
-![image](https://user-images.githubusercontent.com/3910098/198899352-9420caf1-e5f4-4f35-89dc-c3c11eeef2fa.png)
-
+![image](https://user-images.githubusercontent.com/3910098/198899416-05c136d3-f2fa-4a3b-9313-5023e88eaccf.png)
 
 ## Bill of Material
 
@@ -39,6 +38,6 @@ With a voltmeter attached to the output of the DC-DC converter, apply 5V to the 
 
 ## Wire the DC-DC converter
 
-Using short lengths of red and black wire, connect the DC-DC input to the Raspberry Pi 5V and GND lines respectively.
+Using short lengths of red and black wire, connect the DC-DC input to the Raspberry Pi 5V and GND lines respectively, as shown in the wiring diagram.
 
 
