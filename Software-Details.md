@@ -106,5 +106,18 @@ Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tan
 ![image](https://user-images.githubusercontent.com/3910098/198900840-4759a04b-feb2-4e4c-8521-56f93d332fb6.png)
 
 
+## Python Virtual Environment
+
+A [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) (venv) is used to isolate the required Python packages and prevent them from potentially causing issues with the system-installed Python.  One might argue that this is an unnecessary step for a dedicated embedded system, but it's easy to set up and low overhead, and considered best-practice.
+
+The virtual environment is set up by the [install script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#run-the-installer), and is located in `~/.venv` in the user account that runs the software (`gauge` if following the installation instructions).
+
+If you are logged into the Pi via SSH and want to run the gauge Python scripts from the command line, you need to first activate the virtual environment:
+
+`. ~/.venv/bin/activate`
+
+Your shell prompt will show that you're in the virtual environment with a prefix, e.g. `(.venv) gauge@gauge-reader:~ $`
+
+To exit the virtual environment, simply execute `deactivate` from the command line.
 
 
