@@ -139,6 +139,7 @@ Collect all of the required parts for the camera assembly.  You should have:
 * (Qty 2) M2 x 8mm L socket head cap screws
 * (Qty 2) M2 nuts
 * Long M2.5 screw for heating inserts
+* PTFE (or similar) tape
 
 ![image](https://user-images.githubusercontent.com/3910098/198855762-9672e960-ceb5-4430-b231-4b3bb7374941.png)
 
@@ -152,7 +153,7 @@ When hot, gently insert it into the appropriate hole on the camera mount print.
 
 Repeat this for the other insert.
 
-Next, insert the flat flex camera cable into the camera and close the locks.  If you're uncomfortable with the technique, some Googling should help you out.
+Because the camera flex cable runs through a slot and will sit under the DC-DC converter board, I chose to cover a section of it with a layer of PTFE fabric tape.  You can also use electrical tape for this purpose.  Once taped, insert the flat flex camera cable into the camera and close the locks.  If you're uncomfortable with working with flex cables and connectors, some Googling should help you out.
 
 ![image](https://user-images.githubusercontent.com/3910098/198855978-9f63bc61-e940-4772-92fb-34e8975590e4.png)
 
