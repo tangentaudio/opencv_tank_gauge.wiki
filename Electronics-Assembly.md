@@ -2,10 +2,20 @@
 
 ![image](https://user-images.githubusercontent.com/3910098/198899416-05c136d3-f2fa-4a3b-9313-5023e88eaccf.png)
 
-## Raspberry Pi Zero W Pinout
+## Design Shortcuts
 
-![image](https://user-images.githubusercontent.com/3910098/198899490-5ad49d3b-08f3-412a-854f-ad8e438c7ed1.png)
+Strictly speaking, there are some shortcuts taken with this design that might cause some issues in some cases.  The design has been tested by the author, but it may be pure luck that the specific components used worked in that case.
 
+Power budget is the first potential issue.  The goal was to run the entire system from the standard micro USB power input on the Pi Zero W.  By powering the Pi, camera, the DC-DC converter and the RGB LED strip, it is possible for the components of the system to consume more current from the 5V power supply than it is capable of delivering.  The most likely result will be a "sagging" 5V rail, which may result in unreliable operation or other 'strange' issues.  It is also possible, though unlikely, that damage to the Pi or power supply could occur.  Thus, it is highly recommended that you use a high quality micro USB supply - one rated for working with a Pi 3 for example.  Don't just use any old 500mA USB wall wart that you have lying around.
+
+Steps have been taken to limit the current consumption of the additional components, namely:
+
+* The 12V COB LEDs are modified with higher value current limiting resistors to significantly reduce their consumption.
+* The software drives the RGB LEDs at reduced output current levels, and avoids lighting all LEDs in white (the max output case).
+
+Another shortcut is skipping the 3V/5V logic level conversion for the pin that drives the RGB LEDs.  This was done for simplicity of wiring and assembly (aka laziness).  For many types of RGB LEDs, this will work fine.  However, if you're not seeing any output on the LEDs, it's possible this is the cause.  Some Googling should help you find a solution that will help.
+
+Lastly, a design improvement would be to provide a means of switching the vision LEDs on and off.  There's no real benefit to continually performing measurements on the tank, as oil consumption is a relatively slow process.  Being able to shut off the COB LEDs and ceasing image processing for periods of time would be a significant future improvement.
 
 ## Bill of Material
 
