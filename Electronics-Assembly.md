@@ -1,3 +1,19 @@
+## Bill of Material
+
+You will need the following items.  Note that many of the items are generic and available from many sources like eBay, AliExpress, Amazon, etc.
+
+* [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) - preferably without the header soldered on.
+* [Official Raspberry Pi Camera v2](https://www.raspberrypi.com/products/camera-module-v2/)
+* [Pi Zero camera cable, 150mm length](https://www.adafruit.com/product/3157)
+* [Quality micro USB Power Supply](https://www.raspberrypi.com/products/micro-usb-power-supply/)
+* [DC-DC adjustable boost converter (5V to 12V)](https://www.amazon.com/dp/B07RNBJK5F)
+* (Qty 2) [40x20mm white 12V COB LED panel](https://www.amazon.com/Grandview-48-SMD-Adapter-Festoon-40mmX20mm-10PCS/dp/B0716B81LK/)
+* (Qty 2) [NeoPixel sticks 8-RGB](https://www.adafruit.com/product/1426)
+* [0.1" Prototyping Perfboard](https://www.amazon.com/DEYUE-Double-sided-Prototyping-Solder-able-Protoboards/dp/B07FFDFLZ3/) - optional
+* 3-pin header and plug - optional
+* (Qty 2) Surface mount 0603 150 ohm resistors
+* Misc small gauge wire in multiple colors, solder, heat shrink tubing, etc.
+
 ## Wiring Diagram
 
 ![image](https://user-images.githubusercontent.com/3910098/198899416-05c136d3-f2fa-4a3b-9313-5023e88eaccf.png)
@@ -16,22 +32,6 @@ Steps have been taken to limit the current consumption of the additional compone
 Another shortcut is skipping the 3V/5V logic level conversion for the pin that drives the RGB LEDs.  This was done for simplicity of wiring and assembly (aka laziness).  For many types of RGB LEDs, this will work fine.  However, if you're not seeing any output on the LEDs, it's possible this is the cause.  Some Googling should help you find a solution that will help.
 
 Lastly, a design improvement would be to provide a means of switching the vision LEDs on and off.  There's no real benefit to continually performing measurements on the tank, as oil consumption is a relatively slow process.  Being able to shut off the COB LEDs and ceasing image processing for periods of time would be a significant future improvement.
-
-## Bill of Material
-
-You will need the following items.  Note that many of the items are generic and available from many sources like eBay, AliExpress, Amazon, etc.
-
-* [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) - preferably without the header soldered on.
-* [Official Raspberry Pi Camera v2](https://www.raspberrypi.com/products/camera-module-v2/)
-* [Pi Zero camera cable, 150mm length](https://www.adafruit.com/product/3157)
-* [Quality micro USB Power Supply](https://www.raspberrypi.com/products/micro-usb-power-supply/)
-* [DC-DC adjustable boost converter (5V to 12V)](https://www.amazon.com/dp/B07RNBJK5F)
-* (Qty 2) [40x20mm white 12V COB LED panel](https://www.amazon.com/Grandview-48-SMD-Adapter-Festoon-40mmX20mm-10PCS/dp/B0716B81LK/)
-* (Qty 2) [NeoPixel sticks 8-RGB](https://www.adafruit.com/product/1426)
-* [0.1" Prototyping Perfboard](https://www.amazon.com/DEYUE-Double-sided-Prototyping-Solder-able-Protoboards/dp/B07FFDFLZ3/) - optional
-* 3-pin header and plug - optional
-* (Qty 2) Surface mount 0603 150 ohm resistors
-* Misc small gauge wire in multiple colors, solder, heat shrink tubing, etc.
 
 ## Modify and wire the COB LEDs
 
