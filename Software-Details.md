@@ -120,4 +120,15 @@ Your shell prompt will show that you're in the virtual environment with a prefix
 
 To exit the virtual environment, simply execute `deactivate` from the command line.
 
+## Process management via `systemd`
+
+The gauge reader software is split into several components, as discussed above.  Unit files for each component are included in the [`systemd/`](https://github.com/tangentaudio/opencv_tank_gauge/tree/main/systemd) directory of the respository. Additionally, a helper script is included to install or remove the services.  The [install script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#run-the-installer) runs this script automatically.
+
+The following services are configured:
+
+* `gauge.service` - The primary service upon which the various subordinate services depend.  To start or stop the entire gauge reader system, one need only start or stop this service.
+* `gauge-cv.service` - The computer vision service that manages [`gauge.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#computer-vision-cv-module---gaugepy).  This process runs as the `gauge` user.
+* `gauge-webapp.service` - The web app service that manages running the [webapp](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#web-app---webapp) via [gunicorn](https://gunicorn.org/).  The web app runs as the `gauge` user.
+* `gauge-hass.service` - The Home Assistant service that manages [`hass.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#home-assistant-module---hasspy).  The HASS service runs as the `gauge` user.
+* `gauge-display.service` - The NeoPixel display service that manages [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#display-module---displaypy).  This service must run as `root` because it needs access to low-level hardware to drive the RGB LEDs.
 
