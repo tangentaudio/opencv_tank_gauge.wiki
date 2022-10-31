@@ -126,9 +126,10 @@ The gauge reader software is split into several components, as discussed above. 
 
 The following services are configured:
 
-* `gauge.service` - The primary service upon which the various subordinate services depend.  To start or stop the entire gauge reader system, one need only start or stop this service.
+* `gauge.service` - The primary service upon which the various subordinate services depend.  Starting or stopping this service will cause the related services to also start or stop.
 * `gauge-cv.service` - The computer vision service that manages [`gauge.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#computer-vision-cv-module---gaugepy).  This process runs as the `gauge` user.
 * `gauge-webapp.service` - The web app service that manages running the [webapp](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#web-app---webapp) via [gunicorn](https://gunicorn.org/).  The web app runs as the `gauge` user.
 * `gauge-hass.service` - The Home Assistant service that manages [`hass.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#home-assistant-module---hasspy).  The HASS service runs as the `gauge` user.
 * `gauge-display.service` - The NeoPixel display service that manages [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#display-module---displaypy).  This service must run as `root` because it needs access to low-level hardware to drive the RGB LEDs.
 
+The installation script installs and enables the services so that they come up automatically upon reboot.  You can start or stop all pieces of the gauge reader system `systemctl stop gauge` or `systemctl start gauge`.  You can also start or stop individual components, which can be helpful for development, e.g. `systemctl stop gauge-cv`.  This would allow you to make changes to `gauge.py` and run the altered script from the command line (remember the [virtual environment](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#python-virtual-environment)!), while `systemd` keeps the other pieces of the system running for testing.
