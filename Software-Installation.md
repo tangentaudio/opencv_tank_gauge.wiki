@@ -6,7 +6,7 @@
 * [USB OTG cable](https://www.adafruit.com/product/1099) to plug keyboard into Pi Zero W
 * USB keyboard
 * Raspberry Pi 3 or 4 (optional)
-* [Full-Sized HDMI Cable](https://www.adafruit.com/product/608) (Pi 3) or [Micro HDMI Cable](https://www.adafruit.com/product/1322) (Pi 4).
+* [Full-Sized HDMI Cable](https://www.adafruit.com/product/608) (Pi 3) or [Micro HDMI Cable](https://www.adafruit.com/product/1322) (Pi 4) (optional)
 * [Pi 4 power supply](https://www.adafruit.com/product/4298) (optional if using Pi 4 for installation).
 * [Standard Pi camera flex cable](https://www.adafruit.com/product/1646) (optional for testing camera on faster Pi)
 
