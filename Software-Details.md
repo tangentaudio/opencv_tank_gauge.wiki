@@ -84,6 +84,11 @@ REST API endpoints:
 Internal endpoints include:
 * `/video_feed` provides the contents for an `<IMG/>` tag, containing streamed JPG data.  Used by the preview and tuning pages.
 
+#### Running the webapp for development
+
+Normally the web app runs under gunicorn, but for iterating and testing during development, the built-in Flask web server can be used.  Make sure the `gauge-webapp` service is stopped first.  Activate the virtual environment, and then simply run:
+
+`python wsgi.py` from the project root directory.
 
 ### Display module - [`display.py`](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/clients/display.py)
 
