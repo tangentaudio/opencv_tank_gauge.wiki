@@ -12,7 +12,7 @@ The `hass.py` module creates the tank level entity in Home Assistant when it con
 
 ### Threshold Sensors
 
-The [Threshold](https://www.home-assistant.io/integrations/threshold/) integration is a helpful component for creating a binary sensor based on the value of an analog sensor.  A Threshold Sensor can be set up to be TRUE if another sensor's value is above or below a value, or within a certain range.  Additionally, Threshold Sensors have a configurable Hysteresis value, which will help reduce the output changing repeatedly when near the threshold values configured.  In my Home Assistant installation, I have threshold sensors configured for below 50% and below 25%.
+The [Threshold](https://www.home-assistant.io/integrations/threshold/) integration is a helpful component for creating a binary sensor based on the value of an analog sensor.  A Threshold Sensor can be set up to be TRUE if another sensor's value is above or below a value, or within a certain range.  Additionally, Threshold Sensors have a configurable Hysteresis value, which will help prevent the output from changing rapidly when readings are noisy and near the threshold values configured.  In my Home Assistant installation, I have threshold sensors configured for below 50% and below 25%.
 
 To create a Threshold Helper, go to **Settings->Devices & Services->Helpers** and click **CREATE HELPER**.  Choose _Threshold_ from the list and set it up similar to the following:
 
