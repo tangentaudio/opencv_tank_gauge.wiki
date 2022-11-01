@@ -172,7 +172,9 @@ Using the two M2.5 screws and washers, secure the camera assembly to the enclosu
 
 ### Vision Lighting
 
-There are no specific alignment or mounting points for the COB LED modules in the design so you can experiment with the exact location to improve lighting for computer vision processing.  The location shown works satisfactorily, though improvements could be made.  Prepare the wiring, heat-shrink and resistor modification of the COB LED modules, and then you are ready to mount them in the bottom of the main enclosure body.  You might consider using something like Blue-Tak or some form of lighter double-sided adhesive before you commit to the stronger adhesive that is included on the back of the COB modules.
+There are no specific alignment or mounting points for the COB LED modules in the design so you can experiment with the exact location and method of lighting for computer vision processing.  The simple approach of mounting the COB LEDs to the floor of the enclosure works well enough and it's easy, but it's far from ideal from a CV perspective.  A more advanced approach might be to construct a basic coaxial illuminator using a piece of 50% mirror glass.  Additionally, better diffusion of the COB LEDs might help improve image quality.  A future update to the project may introduce improved lighting.
+
+Prepare the wiring, heat-shrink and resistor modification of the COB LED modules, and then you are ready to mount them in the bottom of the main enclosure body.  You might consider using something like Blue-Tak or some form of lighter double-sided adhesive before you commit to the stronger adhesive that is included on the back of the COB modules.
 
 ![image](https://user-images.githubusercontent.com/3910098/198856444-998ea8e2-da69-422a-b508-491eb7c0c576.png)
 
