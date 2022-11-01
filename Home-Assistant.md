@@ -17,6 +17,7 @@ I like to use a few custom Lovelace cards, but you can use the built-in ones if 
 * [vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)
 * [mushroom cards](https://github.com/piitaya/lovelace-mushroom)
 * [mini-graph-card](https://github.com/kalkih/mini-graph-card)
+* [collapsable cards](https://github.com/RossMcMillan92/lovelace-collapsable-cards)
 
 Example dashboard yaml code below:
 
