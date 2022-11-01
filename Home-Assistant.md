@@ -1,0 +1,80 @@
+## Access Token
+
+This `hass.py` module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  The token is stored in a file, `clients/token.hass`.  The [Installation Script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#set-up-home-assistant-token) guides you through installing the token during setup.
+
+Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tank_level`.  It should show up in the **Developer Tools->States** if you search for it.
+
+![image](https://user-images.githubusercontent.com/3910098/198900840-4759a04b-feb2-4e4c-8521-56f93d332fb6.png)
+
+## Dashboard
+
+It's easy to set up a dashboard element to show the current oil tank level, a graph of recent history, and provide a means to view the preview image.
+
+![image](https://user-images.githubusercontent.com/3910098/199278055-735568c2-70e3-4fa3-a2ef-c0d17c08e018.png)
+
+I like to use a few custom Lovelace cards, but you can use the built-in ones if you choose.  These should all be available via HACS.
+
+* [vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)
+* [mushroom cards](https://github.com/piitaya/lovelace-mushroom)
+* [mini-graph-card](https://github.com/kalkih/mini-graph-card)
+
+Example dashboard yaml code below:
+
+```
+type: custom:vertical-stack-in-card
+cards:
+  - type: gauge
+    entity: sensor.oil_tank_level
+    unit: '%'
+    min: 0
+    max: 100
+    severity:
+      green: 60
+      yellow: 40
+      red: 1
+    needle: false
+    name: Fuel Oil Tank
+  - type: custom:mushroom-entity-card
+    entity: sensor.oil_tank_level
+    primary_info: last-updated
+    icon: mdi:gauge
+    secondary_info: none
+    icon_type: none
+    layout: vertical
+  - type: custom:mini-graph-card
+    entities:
+      - entity: sensor.oil_tank_level
+    hours_to_show: 672
+    points_per_hour: 1
+    aggregate_func: max
+    name: Oil Tank Level (28 Day)
+    show:
+      graph: line
+      fill: false
+      y_axis: primary
+      legend: false
+      state: false
+    icon: mdi:gauge
+    smoothing: true
+    line_width: 3
+    color_thresholds:
+      - value: 0
+        color: '#aa0000'
+      - value: 30
+        color: '#aaaa00'
+      - value: 60
+        color: '#00aa00'
+  - type: custom:collapsable-cards
+    title: Gauge OpenCV Processing
+    cards:
+      - type: iframe
+        url: http://10.0.0.163:8080/
+        aspect_ratio: 75%
+      - type: button
+        icon: mdi:open-in-new
+        icon_height: 16px
+        name: Open tuning web page
+        tap_action:
+          action: url
+          url_path: http://10.0.0.163:8080/tune
+```
