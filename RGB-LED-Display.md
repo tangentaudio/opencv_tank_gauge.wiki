@@ -17,9 +17,9 @@ When a new level reading has been produced by the computer vision process, the t
 
 ![image](https://user-images.githubusercontent.com/3910098/199252769-902d9d31-a6aa-4a35-b674-9378f86a8f95.png)
 
-### System Shutdown
+### System Shutdown/Reboot
 
-When you invoke a system shutdown through the tuning web page or via the REST API, the display will indicate shutdown with the lowest LED lit white.
+When you invoke a system shutdown or reboot through the tuning web page or via the REST API, the display will indicate shutdown with the lowest LED lit white.
 
 ![image](https://user-images.githubusercontent.com/3910098/199301158-632bc770-45e4-499b-b648-2d5f0539ddfe.png)
 
