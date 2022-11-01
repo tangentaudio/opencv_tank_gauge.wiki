@@ -14,7 +14,7 @@ This module runs in a continuous loop:
 
 * Pulls fresh configuration values from Redis
 * Captures a frame from the Pi camera in 800x608 resolution
-* Performs a sequence of computer vision (CV) processing steps to find the pixel locations of the indicator and the percentage scale markings
+* Performs a sequence of computer vision (CV) processing steps (called the _pipeline_) to find the pixel locations of the indicator and the percentage scale markings
 * Interpolates the pixel locations of the indicator and scale markings, producing a percentage reading
 * Averages many readings together to produce a final level output, and injects it into Redis
 * Injects a JPEG-encoded tuning preview image into Redis every frame showing detected regions and other helpful data
