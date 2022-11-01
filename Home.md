@@ -63,3 +63,7 @@ If you're interested in the technical details of the software or computer vision
 ## Testing & Calibration
 
 Once you've got it built and the software is installed, read the [Testing & Calibration](Testing-&-Calibration) page to test and calibrate the gauge reader.
+
+## Home Assistant
+
+Once you've got it up and running, read about how you can set up dashboards and notifications in [Home Assistant](Home-Assistant).
