@@ -12,11 +12,31 @@ The `hass.py` module creates the tank level entity in Home Assistant when it con
 
 ### Threshold Sensors
 
-The [Threshold](https://www.home-assistant.io/integrations/threshold/) integration is a helpful component for creating a binary sensor based on the value of an analog sensor, and includes hysteresis.  In my Home Assistant installation, I have threshold sensors configured for below 50% and below 25%.
+The [Threshold](https://www.home-assistant.io/integrations/threshold/) integration is a helpful component for creating a binary sensor based on the value of an analog sensor.  A Threshold Sensor can be set up to be TRUE if another sensor's value is above or below a value, or within a certain range.  Additionally, Threshold Sensors have a configurable Hysteresis value, which will help reduce the output changing repeatedly when near the threshold values configured.  In my Home Assistant installation, I have threshold sensors configured for below 50% and below 25%.
 
 To create a Threshold Helper, go to **Settings->Devices & Services->Helpers** and click **CREATE HELPER**.  Choose _Threshold_ from the list and set it up similar to the following:
 
 ![image](https://user-images.githubusercontent.com/3910098/199286608-ad68455c-5141-44fa-99b0-8bfe844acd2c.png)
+
+### Automation for Notification
+
+Once you have configured a Threshold Sensor, it's easy to build an automation based on the Threshold Sensor entering a certain state.  For example, I choose to send a notification when my tank level dips below 50%. 
+
+Navigate to **Settings->Automations & Scenes** and click **CREATE AUTOMATION**.  Start with an empty automation.
+
+Add a **State Trigger** and choose one of your threshold sensors as the Entity.  Configure it to trigger when the state changes from `off` to `on`.
+
+![image](https://user-images.githubusercontent.com/3910098/199288756-4081a17a-5956-47d4-a870-70a4587dc031.png)
+
+Next, add **Call Service** action, and configure it for `Notifications: Send a persistent notification`.  Enter a message that you'd like to send along with the notification.
+
+![image](https://user-images.githubusercontent.com/3910098/199289130-cd3e9ae9-2925-4bd5-97fa-5f249070dc56.png)
+
+Click **SAVE**, and that's it.  Your automation should be in place!
+
+
+
+
 
 
 ## Dashboard
