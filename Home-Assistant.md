@@ -1,6 +1,6 @@
 ## Access Token
 
-This `hass.py` module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  The token is stored in a file, `clients/token.hass`.  The [Installation Script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#set-up-home-assistant-token) guides you through installing the token during setup.
+This `hass.py` module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  The token is stored in a file, `clients/token.hass`.  The [Installation](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#set-up-home-assistant-token) guides you through installing the token during setup.
 
 Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tank_level`.  It should show up in the **Developer Tools->States** if you search for it.
 
