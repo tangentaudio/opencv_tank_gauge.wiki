@@ -19,7 +19,7 @@ I like to use a few custom Lovelace cards, but you can adapt the example to use 
 * [mini-graph-card](https://github.com/kalkih/mini-graph-card)
 * [collapsable cards](https://github.com/RossMcMillan92/lovelace-collapsable-cards)
 
-Example dashboard yaml code below:
+Example dashboard yaml code below.  Note that you'll need to adjust the preview and tuning URLs for your Raspberry Pi address.
 
 ```
 type: custom:vertical-stack-in-card
