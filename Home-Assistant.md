@@ -10,9 +10,9 @@ Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tan
 
 It's easy to set up a dashboard element to show the current oil tank level, a graph of recent history, and provide a means to view the preview image.
 
-![image](https://user-images.githubusercontent.com/3910098/199278055-735568c2-70e3-4fa3-a2ef-c0d17c08e018.png)
+![image](https://user-images.githubusercontent.com/3910098/199280850-7d91fcb9-cc53-4148-89a6-8d69d434e208.png)
 
-I like to use a few custom Lovelace cards, but you can use the built-in ones if you choose.  These should all be available via HACS.
+I like to use a few custom Lovelace cards, but you can adapt the example to use built-in ones if you choose.  These should all be available via HACS.
 
 * [vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)
 * [mushroom cards](https://github.com/piitaya/lovelace-mushroom)
