@@ -30,6 +30,8 @@ Is this technically the _best_ or even a _sensible_ way to read the level of you
 
 This project started as a fun project to build something cool, and learn a bit more about OpenCV.  I was pleased with the end result enough that I put in the effort to document and share with the world.  Many makers and hobbyists already have 3D printers and Raspberry Pi boards lying around, so there's a good chance this will appeal to others.
 
+I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work.
+
 ## Requirements
 
 Firstly, this project has been designed with indoor (basement) oil tanks in mind.  The 3D-printed enclosure is not weather-tight, and is designed around materials (PLA, particularly) that quickly degrade when exposed to the elements.  Also, it's powered by an AC wall adapter, which would generally be unsafe to use outdoors.  If your tank is outdoors, or even in a crawlspace area, you should consider a different solution.
