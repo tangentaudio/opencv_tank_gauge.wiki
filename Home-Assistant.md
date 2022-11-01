@@ -4,7 +4,7 @@ This `hass.py` module needs a Home Assistant "Long-Lived Access Token" in order 
 
 ## Tank Level Entity
 
-Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tank_level`.  It should show up in the **Developer Tools->States** if you search for it.
+The `hass.py` module creates the tank level entity in Home Assistant when it connects successfully via the API.  Presently the name of the entity is hard coded as `sensor.oil_tank_level`.  It should show up in the **Developer Tools->States** if you search for it, once the gauge reader software is up and running.
 
 ![image](https://user-images.githubusercontent.com/3910098/198900840-4759a04b-feb2-4e4c-8521-56f93d332fb6.png)
 
