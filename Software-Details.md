@@ -103,13 +103,6 @@ This module runs in a continuous loop:
 
 This module is responsible for updating Home Assistant with new tank level readings when they are published.  It simply subscribes to the appropriate channel via Redis and waits for update messages.  Whenever a new value is available, it uses the Home Assistant API to update a tank level sensor entity within Home Assistant.
 
-This module needs a Home Assistant "Long-Lived Access Token" in order to access the API.  At the moment, it is stored in a file, `clients/token.hass`.  The [Installation Script](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Installation#set-up-home-assistant-token) guides you through installing the token during setup.
-
-Presently the name of the Home Assistant entity is hard coded as `sensor.oil_tank_level`.  It should show up in the **Developer Tools->States** if you search for it.
-
-![image](https://user-images.githubusercontent.com/3910098/198900840-4759a04b-feb2-4e4c-8521-56f93d332fb6.png)
-
-
 ## Python Virtual Environment
 
 A [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) (venv) is used to isolate the required Python packages and prevent them from potentially causing issues with the system-installed Python.  One might argue that this is an unnecessary step for a dedicated embedded system, but it's easy to set up and low overhead, and considered best-practice.
