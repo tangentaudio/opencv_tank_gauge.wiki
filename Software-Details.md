@@ -86,7 +86,7 @@ Internal endpoints include:
 
 #### Running the webapp for development
 
-Normally the web app runs under gunicorn, but for iterating and testing during development, the built-in Flask web server can be used.  Make sure the `gauge-webapp` service is stopped first.  Activate the virtual environment, and then simply run:
+Normally the web app runs under gunicorn, but for iterating and testing during development, the built-in Flask web server can be used.  Make sure the `gauge-webapp` service is stopped first.  Activate the [virtual environment](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#python-virtual-environment), and then run:
 
 `python wsgi.py` from the project root directory.
 
