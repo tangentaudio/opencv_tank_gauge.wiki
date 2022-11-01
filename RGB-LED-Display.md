@@ -4,23 +4,23 @@ The 3D printed enclosure entirely covers the float gauge, making it impossible t
 
 ## LED States
 
-![image](https://user-images.githubusercontent.com/3910098/199251338-24fdebec-a644-4bb1-b294-3116fcafa781.png)
+![image](https://user-images.githubusercontent.com/3910098/199302173-6155d908-5822-4e98-b625-1d8dcd75c206.png)
 
 * Initialization: a brief flash with all LEDs blue indicates the system has started up
-* Level 70%-100%: green bar graph
-* Level 30%-<70%: yellow bar graph
-* Level 0%-<30%: flashing red bar graph
+* Level 0% to <30%: flashing red bar graph
+* Level 30% to <70%: yellow bar graph
+* Level 70% to 100%: green bar graph
 
 ### New Level Reading
 
 When a new level reading has been produced by the computer vision process, the topmost LED will flash blue briefly, with the new level reading displayed below.
 
-![image](https://user-images.githubusercontent.com/3910098/199252769-902d9d31-a6aa-4a35-b674-9378f86a8f95.png)
+![image](https://user-images.githubusercontent.com/3910098/199302311-95ef68f2-9c44-4fda-8c99-55a714149dbf.png)
 
 ### System Shutdown/Reboot
 
 When you invoke a system shutdown or reboot through the tuning web page or via the REST API, the display will indicate shutdown with the lowest LED lit white.
 
-![image](https://user-images.githubusercontent.com/3910098/199301158-632bc770-45e4-499b-b648-2d5f0539ddfe.png)
+![image](https://user-images.githubusercontent.com/3910098/199302354-135e0563-41a6-4fcd-973e-c4a8e7a58096.png)
 
 
