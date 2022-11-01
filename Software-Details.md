@@ -1,6 +1,6 @@
 ## Structure
 
-The software is primarily written in Python, and is split into distinct processes that each handle a specific function.  Configuration parameters are stored in a [SQLite3](https://www.sqlite.org/index.html) database, and the software modules communicate with each other using [Redis](https://redis.com/).
+The software is primarily written in Python, and is split into distinct processes that each handle a specific function.  Configuration parameters are stored in a [SQLite3](https://www.sqlite.org/index.html) database, and the software modules communicate with each other in a loosely coupled fashion using [Redis](https://redis.com/).  Redis is used to hold configuration data, level readings, and preview image data.  Additionally the Redis pub/sub mechanism is used to signal events in the system.
 
 The diagram below shows a rough overview of the various components of the system and how they interact. 
 ![image](https://user-images.githubusercontent.com/3910098/199266264-7b475483-6c19-4bbb-8636-6a75717b33e7.png)
