@@ -34,10 +34,11 @@ Next, add **Call Service** action, and configure it for `Notifications: Send a p
 
 Click **SAVE**, and that's it.  Your automation should be in place!
 
+Obviously, you can get a lot more complex and fancy with threshold sensors and automations.  You might consider trying the following:
 
-
-
-
+* Send yourself a notification when your tank gets filled
+* Instead of sending a single notification when the tank level drops below a level, notify yourself every day at a certain time if the tank is below a level to remind yourself to call for a delivery.
+* Use a voice assistant to play an announcement in the house at a certain time of day when the tank is low
 
 ## Dashboard
 
