@@ -67,3 +67,7 @@ The preview also shows some other helpful information, as long as all contours a
 This informational display can be used to see how stable your readings are, and give you some indication of whether you need to do more tuning or make lighting adjustments.  Below shows my system, tuned to produce stable level readings.
 
 ![image](https://user-images.githubusercontent.com/3910098/198896642-6c4641ba-7882-49be-9993-07870aa4a215.png)
+
+## Next Steps
+
+Now you might want to move on to setting up [Home Assistant](Home-Assistant) for cool dashboards and tank level notifications.  You might also want to read about the [RGB LED Display](RGB-LED-Display), so you understand what the various displays mean.
