@@ -9,7 +9,7 @@ This project is the original work of Steve Richardson (steve.richardson@makeitla
 
 * Based on Raspberry Pi Zero W and the official Raspberry Pi camera
 * [Computer vision](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#computer-vision-pipeline) detects position of the indicator relative to the scale markings to determine tank level
-* NeoPixel [RGB LED Display](LED-Display) shows level readings and status at a glance, improving upon the original gauge
+* NeoPixel [RGB LED Display](RGB-LED-Display) shows level readings and status at a glance, improving upon the original gauge
 * [Home Assistant](https://www.home-assistant.io/) integration, allowing creation of custom dashboard displays and automatic notifications when tank level is low
 * HTML5/JS [web app](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Software-Details#web-app---webapp)for realtime camera preview and computer vision parameter tuning
 * REST API for custom integrations
