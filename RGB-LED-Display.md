@@ -11,3 +11,10 @@ The 3D printed enclosure entirely covers the float gauge, making it impossible t
 * Level 30%-<70%: yellow bar graph
 * Level 0%-<30%: flashing red bar graph
 
+### New Level Reading
+
+When a new level reading has been produced by the computer vision process, the topmost LED will flash blue briefly, with the new level reading still displayed below.
+
+![image](https://user-images.githubusercontent.com/3910098/199252769-902d9d31-a6aa-4a35-b674-9378f86a8f95.png)
+
+
