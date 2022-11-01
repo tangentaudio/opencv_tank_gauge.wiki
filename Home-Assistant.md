@@ -19,7 +19,7 @@ I like to use a few custom Lovelace cards, but you can adapt the example to use 
 * [mini-graph-card](https://github.com/kalkih/mini-graph-card)
 * [collapsable cards](https://github.com/RossMcMillan92/lovelace-collapsable-cards)
 
-Example dashboard yaml code below.  Note that you'll need to adjust the preview and tuning URLs for your Raspberry Pi address.
+Example dashboard yaml code below.  Note that you may need to adjust the preview and tuning URLs for your Raspberry Pi address.
 
 ```
 type: custom:vertical-stack-in-card
@@ -69,7 +69,7 @@ cards:
     title: Gauge OpenCV Processing
     cards:
       - type: iframe
-        url: http://10.0.0.163:8080/
+        url: http://gauge-reader.local:8080/
         aspect_ratio: 75%
       - type: button
         icon: mdi:open-in-new
@@ -77,5 +77,5 @@ cards:
         name: Open tuning web page
         tap_action:
           action: url
-          url_path: http://10.0.0.163:8080/tune
+          url_path: http://gauge-reader.local:8080/tune
 ```
