@@ -39,6 +39,7 @@ Obviously, you can get a lot more complex and fancy with threshold sensors and a
 * Send yourself a notification when your tank gets filled
 * Instead of sending a single notification when the tank level drops below a level, notify yourself every day at a certain time if the tank is below a level to remind yourself to call for a delivery.
 * Use a voice assistant to play an announcement in the house at a certain time of day when the tank is low
+* Email or send an SMS message directly to your oil provider when the tank is below a certain level
 
 ## Dashboard
 
