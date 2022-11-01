@@ -5,6 +5,16 @@ Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide t
 
 This project is the original work of Steve Richardson (steve.richardson@makeitlabs.com), and is released under the MIT Open Source license.  It's intended to be useful, educational, and fun.  However, there's no warranty and no guarantee that you won't run your oil tank dry or burn your house down.  If you build this project, that's all on you.
 
+## Features
+
+* Based on Raspberry Pi Zero W and the official Raspberry Pi camera
+* Computer vision detects position of the indicator relative to the scale markings
+* Averaging and outlier rejection of level readings for smooth output
+* NeoPixel [RGB LED Display](LED-Display) shows level readings and status at a glance
+* [Home Assistant](https://www.home-assistant.io/) integration, allowing creation of custom dashboard displays and automatic notifications when tank level is low
+* HTML5/JS web app for realtime camera preview and computer vision parameter tuning
+* REST API for custom integrations
+
 ## Background
 
 First, why would you want or need to read the level of your oil tank? You may also be wondering why anyone would even _have_ an oil tank in their home to begin with?  Home heating oil/fuel oil is an archaic, but popular means of heating homes and making hot water in certain parts of the USA and some other parts of the world.  Yet, it's nearly unheard of in other parts of the country and/or world.  So, while natural gas might be commonly used to produce heat and hot water, many people, particularly in the Northeastern part of the US, use this close cousin of diesel fuel for this purpose.
