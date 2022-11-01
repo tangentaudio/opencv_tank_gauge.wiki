@@ -23,7 +23,7 @@ I did the project as a fun diversion, to build something cool, and to learn a bi
 
 Is this the best (or even a _sensible_) way to read the level of your oil tank?  Not really.  There are commercial gauges on the market, like the [Smart Oil Gauge](https://www.smartoilgauge.com/shop/product/smart-oil-gauge/), which replace a classic float gauge with a distance sensor (optical or ultrasonic) to measure the distance from the top of the tank down to the oil.  The downsides are usually high price ($150-$200 USD), and that they involve an invasive change to the fuel oil tank, which may be a challenge due to rental agreements or local regulations.  Most of these solutions also lose the basic visual gauge functionality that a classic float gauge provides, and only provide an electronic reading via an app.  They are also private cloud-based solutions, and may not provide an API to integrate with your home automation software of choice.
 
-I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work.
+I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work, modulo the variety of helpful examples I found across the internet to learn and solve various specific issues encountered along the way.
 
 ## Background
 
