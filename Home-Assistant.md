@@ -8,6 +8,17 @@ The `hass.py` module creates the tank level entity in Home Assistant when it con
 
 ![image](https://user-images.githubusercontent.com/3910098/198900840-4759a04b-feb2-4e4c-8521-56f93d332fb6.png)
 
+## Creating Notifications
+
+### Threshold Sensors
+
+The [Threshold](https://www.home-assistant.io/integrations/threshold/) integration is a helpful component for creating a binary sensor based on the value of an analog sensor, and includes hysteresis.  In my Home Assistant installation, I have threshold sensors configured for below 50% and below 25%.
+
+To create a Threshold Helper, go to **Settings->Devices & Services->Helpers** and click **CREATE HELPER**.  Choose _Threshold_ from the list and set it up similar to the following:
+
+![image](https://user-images.githubusercontent.com/3910098/199286608-ad68455c-5141-44fa-99b0-8bfe844acd2c.png)
+
+
 ## Dashboard
 
 It's easy to set up a dashboard element to show the current oil tank level, a graph of recent history, and provide a means to view the preview image.
