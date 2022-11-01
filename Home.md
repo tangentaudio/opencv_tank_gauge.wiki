@@ -3,7 +3,9 @@
 ## Introduction
 Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists with experience in 3D printing, electronics, and Linux/Pi should be fine.
 
-This project is the original work of Steve Richardson (steve.richardson@makeitlabs.com), and is released under the MIT Open Source license.  It's intended to be useful, educational, and fun.  However, there's no warranty and no guarantee that you won't run your oil tank dry or burn your house down.  If you build this project, that's all on you.
+This project is the original work of Steve Richardson (steve.richardson@makeitlabs.com), and is released under the [MIT License](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/LICENSE).  It's intended to be useful, educational, and fun.  However, there's no warranty and no guarantee that you won't run your oil tank dry, burn your house down, or upset your cat.  If you build this project, that's all on you.
+
+I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work, modulo the variety of helpful examples I found across the internet to learn and solve various specific issues encountered along the way.  When I embarked on this project, I didn't come across many other similar projects, so I thought it would be worth making it available to the world and documenting it for others.
 
 ## Features
 
@@ -22,8 +24,6 @@ This project uses a $5 Raspberry Pi with WiFi and a tiny video camera to "read" 
 I did the project as a fun diversion, to build something cool, and to learn a bit more about OpenCV.  I was also motivated by the predicted [shortages](https://www.bloomberg.com/news/articles/2022-10-21/heating-oil-being-rationed-in-us-northeast-before-winter-starts) of heating oil for the 2022-2023 winter, in order to keep closer watch of my tank levels.
 
 Is this the best (or even a _sensible_) way to read the level of your oil tank?  Not really.  There are commercial gauges on the market, like the [Smart Oil Gauge](https://www.smartoilgauge.com/shop/product/smart-oil-gauge/), which replace a classic float gauge with a distance sensor (optical or ultrasonic) to measure the distance from the top of the tank down to the oil.  The downsides are usually high price ($150-$200 USD), and that they involve an invasive change to the fuel oil tank, which may be a challenge due to rental agreements or local regulations.  Most of these solutions also lose the basic visual gauge functionality that a classic float gauge provides, and only provide an electronic reading via an app.  They are also private cloud-based solutions, and may not provide an API to integrate with your home automation software of choice.
-
-I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work, modulo the variety of helpful examples I found across the internet to learn and solve various specific issues encountered along the way.
 
 ## Background
 
