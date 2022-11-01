@@ -57,7 +57,7 @@ Because the CV module continuously refreshes configuration values from Redis, th
 
 See the [Tuning Page](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Testing-&-Calibration#tuning) for more detail on how the tuning process works.
 
-#### ⚠️ WEB APP SECURITY ⚠️
+#### ⚠️ WEB APP SECURITY
 
 There is zero security on the web app.  Zero, zilch, none.  Maybe I will add some basic auth at some point, but for now, this is best suited to a network that you fully trust and control.
 
