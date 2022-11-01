@@ -182,7 +182,7 @@ The exact positioning of the wiring is not critical, as long as it is not in the
 
 ### Cables and Boards
 
-After you have spent some time tuning and positioning the camera, you're ready to put the system together completely.  Pass the cables through the slot in the lower lid sections as shown.
+After you have spent some time on [focusing and tuning](Testing-&-Calibration) the camera, you're ready to put the system together completely.  Pass the cables through the slot in the lower lid sections as shown.
 
 ![image](https://user-images.githubusercontent.com/3910098/198856778-4d88047d-34e1-4ae9-9c3a-dc91bc41f42a.png)
 
