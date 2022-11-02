@@ -57,10 +57,6 @@ Because the CV module continuously refreshes configuration values from Redis, th
 
 See the [Tuning Page](https://github.com/tangentaudio/opencv_tank_gauge/wiki/Testing-&-Calibration#tuning) for more detail on how the tuning process works.
 
-#### ⚠️ WEB APP SECURITY
-
-There is zero security on the web app.  Zero, zilch, none.  Maybe I will add some basic auth at some point, but for now, this is best suited to a network that you fully trust and control.
-
 #### Web Endpoints and API
 
 Human-usable endpoints:
@@ -83,6 +79,17 @@ REST API endpoints:
 
 Internal endpoints include:
 * `/video_feed` provides the contents for an `<IMG/>` tag, containing streamed JPG data.  Used by the preview and tuning pages.
+
+#### Web App Security
+
+The web app implements basic authentication via username and password.  The install script walks you through setting up an initial account.
+
+To change account passwords, or add new accounts in the future, run the command line utility `webapp/admin` from a shell.  This launches a simple command-line program to allow you to change the password or role of an existing account (or make a new account), or delete an existing account.
+
+![image](https://user-images.githubusercontent.com/3910098/199371732-12727621-9fad-46f6-8f0d-700cfa0a7b5a.png)
+
+Supporting tokens for API endpoints would be a nice future addition, but this is not supported at this time.  For now, if you need to access API endpoints and embed authentication, the terrible old trick of embedding credentials in the URL will work.  e.g. `http://user:password@gauge-reader.local:8080/api/get_level`
+
 
 #### Running the webapp for development
 
