@@ -104,7 +104,7 @@ cards:
     title: Gauge OpenCV Processing
     cards:
       - type: iframe
-        url: http://gauge-reader.local:8080/
+        url: http://user:password@gauge-reader.local:8080/
         aspect_ratio: 75%
       - type: button
         icon: mdi:open-in-new
