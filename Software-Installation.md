@@ -18,7 +18,7 @@ Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to install Rasp
 
 One of the major benefits of using the Pi Imager software is that it offers configuration of several key settings before flashing the card.  This can allow the Pi to boot up and join a network without having a keyboard and monitor connected.  To access these configuration settings, click the ⚙️ icon in the lower right.
 
-Configure as below, but be sure to set your correct wifi SSID/password.  Also be sure to pick a memorable account password.  It is recommended that you keep the `gauge` username to run the software, as the scripts that manage the system are written to expect this.
+Configure as below, but be sure to set your correct wifi SSID/password.  Also be sure to pick a memorable account password.  NOTE: **It is recommended that you keep the `gauge` username to run the software, as the scripts and configurations expect to be able to find things in that user directory.**
 
 ![image](https://user-images.githubusercontent.com/3910098/198881107-346e6ba0-0c77-42c3-993d-15807b3a2e01.png)
 
@@ -61,6 +61,8 @@ Raspberry Pi OS Lite has very little installed by default.  Get things rolling b
 Clone the Git repository with the following command:
 
 `git clone https://github.com/tangentaudio/opencv_tank_gauge.git`
+
+**Do not clone the repo into another directory name, as the scripts expect to find things in the `opencv_tank_gauge` directory.**
 
 ## Run the Installer
 
