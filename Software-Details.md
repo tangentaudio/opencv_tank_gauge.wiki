@@ -76,9 +76,12 @@ REST API endpoints:
 > }
 > ```
 
-
 Internal endpoints include:
 * `/video_feed` provides the contents for an `<IMG/>` tag, containing streamed JPG data.  Used by the preview and tuning pages.
+
+#### Web Port
+
+By default, the web app runs on port 8080.
 
 #### Web App Security
 
