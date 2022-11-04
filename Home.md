@@ -2,11 +2,9 @@
 ![OpenCV Oil Tank Gauge Reader](https://user-images.githubusercontent.com/3910098/200051994-67c5f417-292a-4f02-be4b-0b632af075ec.png)
 
 ## Introduction
-Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  It's not necessarily a beginner-friendly project, but most hobbyists and makers with experience in 3D printing, electronics, Raspberry Pi, and Linux should be fine.
+Welcome to the OpenCV Tank Gauge Reader project.  This project aims to provide the necessary elements to build a non-invasive fuel oil tank gauge reader using standard off-the-shelf parts and some easy 3D prints.  With built-in Home Assistant integration, it's easy to view the level of your tank from your smart phone, or build sophisticated notifications when your tank is low or gets filled.
 
 This project is the original work of Steve Richardson (steve.richardson@makeitlabs.com), and is released under the [MIT License](https://github.com/tangentaudio/opencv_tank_gauge/blob/main/LICENSE).  It's intended to be useful, educational, and fun.  However, there's no warranty and no guarantee that you won't run your oil tank dry, burn your house down, or upset your cat.  If you build this project, that's all on you.
-
-I make no claim that the _idea_ of this project is original, but the design and implementation presented is all of my own work, modulo the variety of helpful examples I found across the internet to learn and solve various specific issues encountered along the way.  When I embarked on this project, I didn't come across many other similar projects, so I thought it would be worth making it available to the world and documenting it.
 
 ## Features
 
